@@ -1,9 +1,64 @@
 {
- "promos": 14271,
- "active": 14271,
- "open_to_all": 8538,
- "basket_hits": 54,
+ "promos": 14444,
+ "active": 14444,
+ "open_to_all": 8709,
+ "basket_hits": 58,
  "sample": [
+  {
+   "promo_desc": "עגבניות חתוכות מאסטר שף ב13.90",
+   "start": "2026-07-06T00:00:00.000",
+   "end": "2027-01-02T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 1.0,
+   "discounted_price": 13.9,
+   "discount_rate": 26.46,
+   "barcode": "7290107973861"
+  },
+  {
+   "promo_desc": "עגבניות חתוכות מאסטר שף ב13.90",
+   "start": "2026-07-06T00:00:00.000",
+   "end": "2027-01-02T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 1.0,
+   "discounted_price": 13.9,
+   "discount_rate": 30.15,
+   "barcode": "7290111933554"
+  },
+  {
+   "promo_desc": "חטיף חלבון  טודיי 50 גרם 2ב16.90",
+   "start": "2026-09-08T00:00:00.000",
+   "end": "2027-01-02T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 16.9,
+   "discount_rate": 22.48,
+   "barcode": "7290121167024"
+  },
+  {
+   "promo_desc": "חטיף חלבון  טודיי 50 גרם 2ב16.90",
+   "start": "2026-09-08T00:00:00.000",
+   "end": "2027-01-02T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 16.9,
+   "discount_rate": 22.48,
+   "barcode": "7290121167062"
+  },
+  {
+   "promo_desc": "חטיף חלבון  טודיי 50 גרם 2ב16.90",
+   "start": "2026-09-08T00:00:00.000",
+   "end": "2027-01-02T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 16.9,
+   "discount_rate": 22.48,
+   "barcode": "7290121167116"
+  },
   {
    "promo_desc": "וופלים רמי לוי 500 גרם ב8.90",
    "start": "2023-06-18T00:00:00.000",
@@ -14,61 +69,6 @@
    "discounted_price": 8.9,
    "discount_rate": 11.0,
    "barcode": "7290016733716"
-  },
-  {
-   "promo_desc": "וופלים רמי לוי 500 גרם ב8.90",
-   "start": "2023-06-18T00:00:00.000",
-   "end": "2026-11-30T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 1.0,
-   "discounted_price": 8.9,
-   "discount_rate": 11.0,
-   "barcode": "7290016733730"
-  },
-  {
-   "promo_desc": "נייר טואלט כפול 24 גלילים רמי לוי ב39.90",
-   "start": "2025-09-09T00:00:00.000",
-   "end": "2026-12-05T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 1.0,
-   "discounted_price": 39.9,
-   "discount_rate": 18.4,
-   "barcode": "7290103702946"
-  },
-  {
-   "promo_desc": "פטריות שלמות 400 גרם רמי לוי ב4.90",
-   "start": "2024-07-02T00:00:00.000",
-   "end": "2026-11-30T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 1.0,
-   "discounted_price": 4.9,
-   "discount_rate": 16.95,
-   "barcode": "7290001591598"
-  },
-  {
-   "promo_desc": "וופל מצופים 640 גרם רמי לוי ב11.90",
-   "start": "2025-11-20T00:00:00.000",
-   "end": "2026-12-12T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 1.0,
-   "discounted_price": 11.9,
-   "discount_rate": 21.19,
-   "barcode": "7290003318827"
-  },
-  {
-   "promo_desc": "לחם אקטיב חיטה מלאה 100% ברמן 750ג ב12.9",
-   "start": "2026-11-11T00:00:00.000",
-   "end": "2026-12-05T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 1.0,
-   "discounted_price": 12.9,
-   "discount_rate": 18.87,
-   "barcode": "7290000497044"
   }
  ]
 }

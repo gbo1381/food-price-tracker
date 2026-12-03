@@ -32,7 +32,7 @@ food,120190,שימורי דגים ודגים מעובדים,ramilevy,3,3,3
 food,120190,שימורי דגים ודגים מעובדים,shufersal,3,3,1
 food,120190,שימורי דגים ודגים מעובדים,tivtaam,3,3,0
 food,120210,שמנים,ramilevy,3,3,3
-food,120210,שמנים,shufersal,3,3,1
+food,120210,שמנים,shufersal,3,2,0
 food,120210,שמנים,tivtaam,3,3,0
 food,120220,מרגרינה,ramilevy,3,3,0
 food,120220,מרגרינה,shufersal,3,3,0
@@ -52,7 +52,7 @@ food,120270,חמאה,tivtaam,3,3,0
 food,120280,גבינה,ramilevy,3,2,1
 food,120280,גבינה,shufersal,3,2,1
 food,120280,גבינה,tivtaam,3,2,0
-food,120285,גלידות,ramilevy,3,3,1
+food,120285,גלידות,ramilevy,3,3,2
 food,120285,גלידות,shufersal,3,3,2
 food,120285,גלידות,tivtaam,3,3,0
 food,120300,"תבלינים, רטבים, מוצרים לעוגה ומזון לתינוקות",ramilevy,3,3,2

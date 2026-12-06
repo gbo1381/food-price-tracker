@@ -1,8 +1,8 @@
 {
- "promos": 14722,
- "active": 14722,
- "open_to_all": 8806,
- "basket_hits": 62,
+ "promos": 11938,
+ "active": 11938,
+ "open_to_all": 6161,
+ "basket_hits": 48,
  "sample": [
   {
    "promo_desc": "עגבניות חתוכות מאסטר שף ב13.90",
@@ -60,15 +60,15 @@
    "barcode": "7290121167116"
   },
   {
-   "promo_desc": "נייר טואלט כפול 24 גלילים רמי לוי ב39.90",
-   "start": "2025-09-09T00:00:00.000",
-   "end": "2026-12-05T23:59:00.000",
+   "promo_desc": "וופל מצופים 640 גרם רמי לוי ב11.90",
+   "start": "2025-11-20T00:00:00.000",
+   "end": "2026-12-12T23:59:00.000",
    "clubs": "0",
    "is_coupon": "0",
    "min_qty": 1.0,
-   "discounted_price": 39.9,
-   "discount_rate": 18.4,
-   "barcode": "7290103702946"
+   "discounted_price": 11.9,
+   "discount_rate": 21.19,
+   "barcode": "7290003318827"
   }
  ]
 }

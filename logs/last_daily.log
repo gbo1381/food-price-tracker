@@ -1,11 +1,11 @@
-16:05:58 === mode daily ===
-16:06:00   shufersal: PriceFull PriceFull7290027600007-002-290-20261207-030000.gz -> 9045 rows
-16:06:01   shufersal: PromoFull PromoFull7290027600007-002-290-20261207-030000.gz -> 10137 rows
-16:06:16   ramilevy: PriceFull PriceFull7290058140886-001-055-20261207-180011.gz -> 14379 rows
-16:06:21   ramilevy: PromoFull PromoFull7290058140886-001-055-20261207-180107.gz -> 13786 rows
-16:06:28   tivtaam: PriceFull PriceFull7290873255550-000-014-20261207-004004.gz -> 23555 rows
-16:06:30   tivtaam: PromoFull PromoFull7290873255550-000-014-20261207-004004.gz -> 33581 rows
-16:08:02 carrefour: daily FAILED HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7659f84f6ab0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))
+15:51:31 === mode daily ===
+15:51:33   shufersal: PriceFull PriceFull7290027600007-002-290-20261208-030000.gz -> 9047 rows
+15:51:34   shufersal: PromoFull PromoFull7290027600007-002-290-20261208-030000.gz -> 10159 rows
+15:51:39   ramilevy: PriceFull PriceFull7290058140886-001-055-20261208-120011.gz -> 14365 rows
+15:51:40   ramilevy: PromoFull PromoFull7290058140886-001-055-20261208-060110.gz -> 13775 rows
+15:51:47   tivtaam: PriceFull PriceFull7290873255550-000-014-20261208-075243.gz -> 23563 rows
+15:51:48   tivtaam: PromoFull PromoFull7290873255550-000-014-20261208-075243.gz -> 33586 rows
+15:53:20 carrefour: daily FAILED HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x79451d3df740>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))
 Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
     sock = connection.create_connection(
@@ -33,7 +33,7 @@ Traceback (most recent call last):
                        ^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
     raise ConnectTimeoutError(
-urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7659f84f6ab0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)')
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x79451d3df740>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)')
 
 The above exception was the direct cause of the following exception:
 
@@ -47,7 +47,7 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7659f84f6ab0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x79451d3df740>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))
 
 During handling of the above exception, another exception occurred:
 
@@ -75,6 +75,6 @@ Traceback (most recent call last):
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 717, in send
     raise ConnectTimeout(e, request=request)
-requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7659f84f6ab0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))
-16:08:02 daily: 282 observations written to 2026-12.csv
-16:08:02 {"date": "2026-12-07", "run_utc": "2026-12-07T16:05:58+00:00", "chains": {"shufersal": {"ok": true, "price_file": "PriceFull7290027600007-002-290-20261207-030000.gz", "promo_file": "PromoFull7290027600007-002-290-20261207-030000.gz", "basket_items": 93, "found": 83, "on_promo": 23}, "ramilevy": {"ok": true, "price_file": "PriceFull7290058140886-001-055-20261207-180011.gz", "promo_file": "PromoFull7290058140886-001-055-20261207-180107.gz", "basket_items": 95, "found": 91, "on_promo": 37}, "tivtaam": {"ok": true, "price_file": "PriceFull7290873255550-000-014-20261207-004004.gz", "promo_file": "PromoFull7290873255550-000-014-20261207-004004.gz", "basket_items": 94, "found": 91, "on_promo": 12}, "carrefour": {"ok": false, "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7659f84f6ab0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))"}}}
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x79451d3df740>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))
+15:53:20 daily: 282 observations written to 2026-12.csv
+15:53:20 {"date": "2026-12-08", "run_utc": "2026-12-08T15:51:31+00:00", "chains": {"shufersal": {"ok": true, "price_file": "PriceFull7290027600007-002-290-20261208-030000.gz", "promo_file": "PromoFull7290027600007-002-290-20261208-030000.gz", "basket_items": 93, "found": 83, "on_promo": 23}, "ramilevy": {"ok": true, "price_file": "PriceFull7290058140886-001-055-20261208-120011.gz", "promo_file": "PromoFull7290058140886-001-055-20261208-060110.gz", "basket_items": 95, "found": 91, "on_promo": 36}, "tivtaam": {"ok": true, "price_file": "PriceFull7290873255550-000-014-20261208-075243.gz", "promo_file": "PromoFull7290873255550-000-014-20261208-075243.gz", "basket_items": 94, "found": 91, "on_promo": 12}, "carrefour": {"ok": false, "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x79451d3df740>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))"}}}

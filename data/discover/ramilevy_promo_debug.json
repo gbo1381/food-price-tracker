@@ -1,74 +1,74 @@
 {
- "promos": 13775,
- "active": 13775,
- "open_to_all": 7931,
- "basket_hits": 57,
+ "promos": 14087,
+ "active": 14087,
+ "open_to_all": 8149,
+ "basket_hits": 58,
  "sample": [
   {
-   "promo_desc": "עגבניות חתוכות מאסטר שף ב13.90",
-   "start": "2026-07-06T00:00:00.000",
-   "end": "2027-01-02T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 1.0,
-   "discounted_price": 13.9,
-   "discount_rate": 26.46,
-   "barcode": "7290107973861"
-  },
-  {
-   "promo_desc": "עגבניות חתוכות מאסטר שף ב13.90",
-   "start": "2026-07-06T00:00:00.000",
-   "end": "2027-01-02T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 1.0,
-   "discounted_price": 13.9,
-   "discount_rate": 30.15,
-   "barcode": "7290111933554"
-  },
-  {
-   "promo_desc": "חטיף חלבון  טודיי 50 גרם 2ב16.90",
-   "start": "2026-09-08T00:00:00.000",
+   "promo_desc": "פטריות חתוכות/שלמות רמי לוי 2ב8.90",
+   "start": "2026-06-04T00:00:00.000",
    "end": "2027-01-02T23:59:00.000",
    "clubs": "0",
    "is_coupon": "0",
    "min_qty": 2.0,
-   "discounted_price": 16.9,
-   "discount_rate": 22.48,
-   "barcode": "7290121167024"
+   "discounted_price": 8.9,
+   "discount_rate": 9.18,
+   "barcode": "7290001591581"
   },
   {
-   "promo_desc": "חטיף חלבון  טודיי 50 גרם 2ב16.90",
-   "start": "2026-09-08T00:00:00.000",
+   "promo_desc": "פטריות חתוכות/שלמות רמי לוי 2ב8.90",
+   "start": "2026-06-04T00:00:00.000",
    "end": "2027-01-02T23:59:00.000",
    "clubs": "0",
    "is_coupon": "0",
    "min_qty": 2.0,
-   "discounted_price": 16.9,
-   "discount_rate": 22.48,
-   "barcode": "7290121167062"
+   "discounted_price": 8.9,
+   "discount_rate": 24.58,
+   "barcode": "7290001591598"
   },
   {
-   "promo_desc": "חטיף חלבון  טודיי 50 גרם 2ב16.90",
-   "start": "2026-09-08T00:00:00.000",
+   "promo_desc": "פטריות חתוכות/שלמות רמי לוי 2ב8.90",
+   "start": "2026-06-04T00:00:00.000",
    "end": "2027-01-02T23:59:00.000",
    "clubs": "0",
    "is_coupon": "0",
    "min_qty": 2.0,
-   "discounted_price": 16.9,
-   "discount_rate": 22.48,
-   "barcode": "7290121167116"
+   "discounted_price": 8.9,
+   "discount_rate": 9.18,
+   "barcode": "7290020661159"
   },
   {
-   "promo_desc": "וופל מצופים 640 גרם רמי לוי ב11.90",
-   "start": "2025-11-20T00:00:00.000",
-   "end": "2026-12-12T23:59:00.000",
+   "promo_desc": "פטריות חתוכות/שלמות רמי לוי 2ב8.90",
+   "start": "2026-06-04T00:00:00.000",
+   "end": "2027-01-02T23:59:00.000",
    "clubs": "0",
    "is_coupon": "0",
-   "min_qty": 1.0,
-   "discounted_price": 11.9,
-   "discount_rate": 21.19,
-   "barcode": "7290003318827"
+   "min_qty": 2.0,
+   "discounted_price": 8.9,
+   "discount_rate": 24.58,
+   "barcode": "7290020661166"
+  },
+  {
+   "promo_desc": "פטריות חתוכות/שלמות רמי לוי 2ב8.90",
+   "start": "2026-06-04T00:00:00.000",
+   "end": "2027-01-02T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 8.9,
+   "discount_rate": 9.18,
+   "barcode": "7290117260432"
+  },
+  {
+   "promo_desc": "תה ארל גריי 25יח רמילוי 2ב10.90",
+   "start": "2026-08-16T00:00:00.000",
+   "end": "2027-05-01T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 10.9,
+   "discount_rate": 38.76,
+   "barcode": "7290018566916"
   }
  ]
 }

@@ -1,5 +1,5 @@
-days: 84 | latest index:
+days: 85 | latest index:
     group       index   dod_pct  sub_items  coverage_permille
-166  food  104.330788  0.112517         29             114.16
-167    fv  104.322547 -0.412752          2              23.74
+168  food  104.312889 -0.017156         29             114.16
+169    fv  104.322547  0.000000          2              23.74
 workbook -> /home/runner/work/food-price-tracker/food-price-tracker/data/workbook/מעקב מחירי מזון.xlsx

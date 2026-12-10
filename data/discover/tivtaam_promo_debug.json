@@ -1,7 +1,7 @@
 {
- "promos": 33590,
- "active": 33590,
- "open_to_all": 4174,
+ "promos": 33615,
+ "active": 33615,
+ "open_to_all": 4181,
  "basket_hits": 125,
  "sample": [
   {
@@ -11,8 +11,8 @@
    "clubs": "1 - המועדון החדש",
    "is_coupon": "0",
    "min_qty": 1.0,
-   "discounted_price": 602.1,
-   "discount_rate": 10.0,
+   "discounted_price": null,
+   "discount_rate": null,
    "barcode": "7290001829455"
   },
   {

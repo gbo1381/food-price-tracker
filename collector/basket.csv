@@ -1,4 +1,4 @@
-﻿chain,group,cbs_code,cbs_name,product_name,barcode,brand,kind,match
+chain,group,cbs_code,cbs_name,product_name,barcode,brand,kind,match
 carrefour,food,120070,לחם,אנג'ל לחם PRO מלא פר,7290020216953,",",packaged,shared/4
 carrefour,food,120070,לחם,לחם אחיד פרוס 900 גרם,7290018500361,מאפיית שלמה א. אנג'ל,packaged,shared/4
 carrefour,food,120070,לחם,לחמניות בשקית 6*75 גרם,7290002065555,מאפיית שלמה א. אנג'ל,packaged,shared/4
@@ -376,4 +376,3 @@ tivtaam,fv,120043,פירות טריים,בננות: בננות,4412616,,weighted
 tivtaam,fv,120043,פירות טריים,מלון: מלון,4412807,,weighted,weighted-name
 tivtaam,fv,120043,פירות טריים,ענבים: ענבים שחורים,7290013128324,,weighted,weighted-name
 tivtaam,fv,120043,פירות טריים,תפוזים: תפוזים,4412432,,weighted,weighted-name
-tivtaam,fv,120043,פירות טריים,תפוחים: תפוח עץ מיובש טבעות במשקל,3213498,,weighted,weighted-name

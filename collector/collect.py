@@ -73,7 +73,9 @@ def _alarm(signum, frame):
 
 
 def with_budget(seconds, fn, *a, **k):
-    """Run fn with a hard wall-clock budget (Linux only)."""
+    """Run fn with a hard wall-clock budget (Linux only; on Windows the HTTP timeouts are the only limit)."""
+    if not hasattr(signal, "SIGALRM"):
+        return fn(*a, **k)
     signal.signal(signal.SIGALRM, _alarm)
     signal.alarm(int(seconds))
     try:
@@ -312,12 +314,15 @@ def write_wide(name: str, day, parts: list[pd.DataFrame]) -> None:
     _write_gz_csv(obs.round(3), DATA / "wide" / day.strftime("%Y-%m") / f"{day.isoformat()}_{name}.csv.gz")
 
 
-def mode_daily(ads, on):
+def mode_daily(ads, on, only: set | None = None):
+    """only: collect just these chains (the Carrefour run on Guy's PC). Without it, chains marked
+    "where": "local" in config.json are skipped: GitHub's servers cannot reach them."""
     basket = pd.read_csv(ROOT / "collector" / "basket.csv", dtype={"barcode": str, "cbs_code": str})
     basket["barcode"] = basket["barcode"].str.strip()
     obs_all = []
     status = {"date": on.isoformat(), "run_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "chains": {}}
-    for ch in CFG["chains"]:
+    chains = [c for c in CFG["chains"] if (c["chain"] in only if only else c.get("where") != "local")]
+    for ch in chains:
         name, main = ch["chain"], ch.get("store_id")
         if main is None:
             continue
@@ -369,7 +374,9 @@ def mode_daily(ads, on):
         for day, parts in wide_parts.items():
             write_wide(name, day, parts)
         status["chains"].setdefault(name, {"ok": False})["stores"] = st_status
-    (DATA / "latest.json").write_text(json.dumps(status, ensure_ascii=False, indent=1), encoding="utf-8")
+    # a local run writes only its own files, so its push never conflicts with GitHub's daily run
+    sfx = "_" + "_".join(sorted(only)) if only else ""
+    (DATA / f"latest{sfx}.json").write_text(json.dumps(status, ensure_ascii=False, indent=1), encoding="utf-8")
     if not obs_all:
         raise SystemExit("no chain succeeded")
     obs = pd.concat(obs_all, ignore_index=True)
@@ -388,7 +395,7 @@ def mode_daily(ads, on):
     # one chain's file can be dated differently from another's (a run after midnight): write per month,
     # replacing only the (date, chain) pairs collected now, so a re-run is idempotent
     for ym, part in obs.groupby(obs["date"].str[:7]):
-        fn = pdir / f"{ym}.csv"
+        fn = pdir / f"{ym}{sfx}.csv"
         if fn.exists():
             old = pd.read_csv(fn, dtype={"barcode": str, "cbs_code": str})
             done = set(zip(part["date"], part["chain"]))
@@ -396,6 +403,9 @@ def mode_daily(ads, on):
             part = pd.concat([old, part], ignore_index=True)
         part.to_csv(fn, index=False, encoding="utf-8")
         log(f"daily: {fn.name} now {len(part)} rows")
+    if only:
+        log(json.dumps(status, ensure_ascii=False))
+        return
     last = obs["date"].max()
     cov = (
         obs[obs["date"] == last]
@@ -410,6 +420,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", required=True, help="discover|catalog|daily, comma-separated for several")
     ap.add_argument("--date", help="override observation date YYYY-MM-DD")
+    ap.add_argument("--chains", help="daily mode: collect only these chains (comma-separated)")
     a = ap.parse_args()
     on = datetime.strptime(a.date, "%Y-%m-%d").date() if a.date else today_il()
     ads = make_adapters(CFG)
@@ -420,7 +431,7 @@ def main():
         elif mode == "catalog":
             mode_catalog(ads, on)
         elif mode == "daily":
-            mode_daily(ads, on)
+            mode_daily(ads, on, set(a.chains.split(",")) if a.chains else None)
         else:
             raise SystemExit(f"unknown mode {mode}")
 

@@ -26,9 +26,18 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) food-price-tracker/1.0 (res
 TIMEOUT = 90
 
 
-def _session() -> requests.Session:
+def _session(retries: int = 4) -> requests.Session:
+    """Session that retries timeouts, dropped connections and 5xx answers with a growing pause
+    (5, 10, 20, 40 s). Shufersal's listing page times out on some mornings; one retry is usually enough."""
+    from requests.adapters import HTTPAdapter
+    from urllib3.util.retry import Retry
+
     s = requests.Session()
     s.headers.update(UA)
+    retry = Retry(total=retries, connect=retries, read=retries, status=retries, backoff_factor=5,
+                  status_forcelist=(429, 500, 502, 503, 504), allowed_methods=None, raise_on_status=False)
+    s.mount("https://", HTTPAdapter(max_retries=retry))
+    s.mount("http://", HTTPAdapter(max_retries=retry))
     return s
 
 
@@ -121,6 +130,35 @@ def parse_prices(xml_bytes: bytes) -> list[dict]:
             }
         )
     return out
+
+
+def parse_stores(xml_bytes: bytes) -> list[dict]:
+    """Stores file -> [{store_id, name, city, address, subchain}] (field names vary by chain)."""
+    root = etree.fromstring(xml_bytes, parser=etree.XMLParser(recover=True, huge_tree=True))
+    out = []
+    for st in _iter(root, "Store"):
+        sid = _txt(st, "StoreId", "StoreID")
+        if not sid or not sid.strip().isdigit():
+            continue
+        out.append({
+            "store_id": int(sid),
+            "name": _txt(st, "StoreName", default=""),
+            "city": _txt(st, "City", default=""),
+            "address": _txt(st, "Address", default=""),
+            "subchain": _txt(st, "SubChainName", "SubChainId", default=""),
+        })
+    return out
+
+
+def file_date(fname: str):
+    """Date embedded in a transparency file name (…-YYYYMMDD-HHMMSS…), or None."""
+    m = re.search(r"-(20\d{6})(?:-?\d{4,6})?", fname or "")
+    if not m:
+        return None
+    try:
+        return datetime.strptime(m.group(1), "%Y%m%d").date()
+    except ValueError:
+        return None
 
 
 def _parse_dt(s: str | None):
@@ -433,7 +471,7 @@ class Carrefour:
     BASE = "https://prices.carrefour.co.il"
 
     def __init__(self):
-        self.s = _session()
+        self.s = _session(retries=1)
 
     def _links_from_html(self, html: str) -> list[dict]:
         out = []
@@ -449,12 +487,12 @@ class Carrefour:
     def discover(self) -> dict:
         """Return raw material for adapter design: index html + any JSON endpoints that answer."""
         info = {}
-        r = self.s.get(self.BASE + "/", timeout=TIMEOUT)
+        r = self.s.get(self.BASE + "/", timeout=(15, TIMEOUT))
         info["index_status"] = r.status_code
         info["index_html"] = r.text
         for ep in ["/api/files", "/files", "/file", "/list", "/api/list", "/getfiles", "/api/getfiles", "/?page=1", "/Prices", "/prices"]:
             try:
-                rr = self.s.get(self.BASE + ep, timeout=TIMEOUT)
+                rr = self.s.get(self.BASE + ep, timeout=(15, TIMEOUT))
                 info[ep] = {"status": rr.status_code, "ctype": rr.headers.get("content-type", ""), "head": rr.text[:3000]}
             except Exception as e:  # noqa
                 info[ep] = {"error": str(e)}
@@ -464,7 +502,7 @@ class Carrefour:
         # The index page embeds the full day's file list as a JS array:
         #   const path = 'YYYYMMDD';  const files = [{name,size,modified}, ...];
         # download link = origin + '/' + path + '/' + filename
-        r = self.s.get(self.BASE + "/", timeout=TIMEOUT)
+        r = self.s.get(self.BASE + "/", timeout=(15, TIMEOUT))
         r.raise_for_status()
         html = r.text
         mp = re.search(r"const path\s*=\s*'([^']+)'", html)
@@ -494,7 +532,7 @@ class Carrefour:
         return out
 
     def fetch(self, url: str) -> bytes:
-        r = self.s.get(url, timeout=TIMEOUT)
+        r = self.s.get(url, timeout=(15, TIMEOUT))
         r.raise_for_status()
         return r.content
 

@@ -72,3 +72,6 @@ jobs:
           git diff --cached --quiet && echo "nothing to commit" || git commit -m "collect ${{ steps.mode.outputs.mode }} $(date -u +%FT%H:%M)"
           git pull --rebase origin main || true
           git push
+      - name: alert when a chain is not collected
+        if: contains(steps.mode.outputs.mode, 'daily')
+        run: python collector/check_status.py

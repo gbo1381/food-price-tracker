@@ -1,0 +1,33 @@
+"""Exit with an error (so GitHub sends a failure e-mail) when a chain stops being collected.
+
+To avoid a daily e-mail for a chain that is known to be down, the run fails only on the first day a
+chain is missing and then once every 7 days while it stays missing."""
+from __future__ import annotations
+import glob
+import sys
+from pathlib import Path
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+fs = sorted(glob.glob(str(ROOT / "data" / "prices" / "*.csv")))
+df = pd.concat([pd.read_csv(f, usecols=["date", "chain", "found"]) for f in fs], ignore_index=True)
+df = df[df.found == 1]
+df["date"] = pd.to_datetime(df["date"])
+last = df["date"].max()
+basket = pd.read_csv(ROOT / "collector" / "basket.csv", usecols=["chain"])
+alerts, notes = [], []
+for ch in sorted(basket.chain.unique()):
+    d = df[df.chain == ch]
+    if d.empty:
+        alerts.append(f"{ch}: never collected"); continue
+    gap = int((last - d["date"].max()).days)
+    if gap == 0:
+        continue
+    msg = f"{ch}: not collected for {gap} day(s), last on {d['date'].max():%Y-%m-%d}"
+    (alerts if gap == 1 or gap % 7 == 0 else notes).append(msg)
+for n in notes:
+    print("still missing -", n)
+if alerts:
+    print("ALERT -", "; ".join(alerts))
+    sys.exit(1)
+print("all chains collected on", f"{last:%Y-%m-%d}" if not notes else f"{last:%Y-%m-%d} (except the chains listed above)")

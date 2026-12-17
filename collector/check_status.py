@@ -15,6 +15,8 @@ df = df[df.found == 1]
 df["date"] = pd.to_datetime(df["date"])
 last = df["date"].max()
 basket = pd.read_csv(ROOT / "collector" / "basket.csv", usecols=["chain"])
+import json as _json
+LOCAL = {c["chain"] for c in _json.loads((ROOT / "collector" / "config.json").read_text(encoding="utf-8"))["chains"] if c.get("where") == "local"}
 alerts, notes = [], []
 for ch in sorted(basket.chain.unique()):
     d = df[df.chain == ch]
@@ -24,7 +26,10 @@ for ch in sorted(basket.chain.unique()):
     if gap == 0:
         continue
     msg = f"{ch}: not collected for {gap} day(s), last on {d['date'].max():%Y-%m-%d}"
-    (alerts if gap == 1 or gap % 7 == 0 else notes).append(msg)
+    first = 2 if ch in LOCAL else 1  # a chain collected on Guy's PC may simply not have run yet today
+    if gap < first:
+        continue
+    (alerts if gap == first or gap % 7 == 0 else notes).append(msg)
 # secondary stores of the wide basket: report, do not fail the run
 import json
 lj = ROOT / "data" / "latest.json"

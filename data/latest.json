@@ -1,34 +1,121 @@
 {
  "date": "2026-12-17",
- "run_utc": "2026-12-17T12:17:36+00:00",
+ "run_utc": "2026-12-17T13:04:56+00:00",
  "chains": {
   "shufersal": {
    "ok": true,
+   "date": "2026-12-17",
    "price_file": "PriceFull7290027600007-002-290-20261217-030000.gz",
    "promo_file": "PromoFull7290027600007-002-290-20261217-030000.gz",
    "basket_items": 93,
    "found": 82,
-   "on_promo": 26
+   "on_promo": 26,
+   "stores": {
+    "290": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290027600007-002-290-20261217-030000.gz",
+     "items": 5282
+    },
+    "260": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290027600007-002-260-20261217-030000.gz",
+     "items": 5197
+    },
+    "359": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290027600007-002-359-20261217-030000.gz",
+     "items": 5016
+    },
+    "65": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290027600007-002-065-20261217-030000.gz",
+     "items": 4881
+    }
+   }
   },
   "ramilevy": {
    "ok": true,
+   "date": "2026-12-17",
    "price_file": "PriceFull7290058140886-001-055-20261217-060006.gz",
    "promo_file": "PromoFull7290058140886-001-055-20261217-120110.gz",
    "basket_items": 95,
    "found": 91,
-   "on_promo": 36
+   "on_promo": 36,
+   "stores": {
+    "55": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290058140886-001-055-20261217-060006.gz",
+     "items": 6884
+    },
+    "5": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290058140886-001-005-20261217-120010.gz",
+     "items": 7119
+    },
+    "36": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290058140886-001-036-20261217-120431.gz",
+     "items": 6878
+    },
+    "9": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290058140886-001-009-20261217-120121.gz",
+     "items": 6773
+    }
+   }
   },
   "tivtaam": {
    "ok": true,
+   "date": "2026-12-17",
    "price_file": "PriceFull7290873255550-000-014-20261217-004005.gz",
    "promo_file": "PromoFull7290873255550-000-014-20261217-004005.gz",
    "basket_items": 93,
    "found": 90,
-   "on_promo": 11
+   "on_promo": 11,
+   "stores": {
+    "14": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290873255550-000-014-20261217-004005.gz",
+     "items": 13566
+    },
+    "70": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290873255550-000-070-20261217-004005.gz",
+     "items": 4636
+    },
+    "12": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290873255550-000-012-20261217-004005.gz",
+     "items": 10880
+    },
+    "15": {
+     "ok": true,
+     "date": "2026-12-17",
+     "price_file": "PriceFull7290873255550-000-015-20261217-004005.gz",
+     "items": 13190
+    }
+   }
   },
   "carrefour": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7dea23edffe0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))"
+   "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x79e5a8c52480>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))",
+   "stores": {
+    "9": {
+     "ok": false,
+     "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x79e5a8c52480>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))"
+    }
+   }
   }
  }
 }

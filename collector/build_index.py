@@ -208,7 +208,7 @@ def _boot_se(rel: pd.DataFrame, strat: bool = False, n: int = 200, seed: int = 7
 
 def matched(a0: pd.DataFrame, a1: pd.DataFrame, col: str, min0: int, min1: int, meta: pd.DataFrame, trim: bool) -> pd.DataFrame:
     """Products seen >= min0 days in month 0 and >= min1 days in month 1; lr = log(mean1 / mean0)."""
-    j = a0[["n", col + "_sum"]].join(a1[["n", col + "_sum"]], lsuffix="0", rsuffix="1", how="inner")
+    j = a0[["n", col + "_sum"]].merge(a1[["n", col + "_sum"]], left_index=True, right_index=True, suffixes=("0", "1"))
     j = j[(j.n0 >= min0) & (j.n1 >= min1)]
     m0, m1 = j[col + "_sum0"] / j.n0, j[col + "_sum1"] / j.n1
     j = j.assign(lr=np.log(m1 / m0))[(m0 > 0) & (m1 > 0)]
@@ -267,7 +267,7 @@ def daily_links(df: pd.DataFrame, meta: pd.DataFrame, basket: str, skip: set = f
     for d0, d1 in zip(dates[:-1], dates[1:]):
         if d1 in skip:
             continue
-        p = by_day[d0].join(by_day[d1], lsuffix="0", rsuffix="1", how="inner")
+        p = by_day[d0].merge(by_day[d1], left_index=True, right_index=True, suffixes=("0", "1"))
         for c in CONCEPTS:
             q = p[(p[c + "0"] > 0) & (p[c + "1"] > 0)]
             j = meta.loc[meta.index.intersection(q.index)].copy()

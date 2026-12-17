@@ -224,8 +224,10 @@ def _region(st: dict) -> str | None:
     import re
     text = " ".join(str(st.get(k) or "") for k in ("name", "city", "address"))
     code = str(st.get("city") or "").strip()
-    for reg, (pat, codes) in REGIONS.items():
-        if code in codes or re.search(pat, text):
+    if code.isdigit():  # a CBS locality code is unambiguous; the address text is not ("שדרות ירושלים" in Jaffa)
+        return next((reg for reg, (_, codes) in REGIONS.items() if code in codes), None)
+    for reg, (pat, _) in REGIONS.items():
+        if re.search(pat, text):
             return reg
     return None
 

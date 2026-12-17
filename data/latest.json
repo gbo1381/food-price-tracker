@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "run_utc": "2026-12-17T11:13:01+00:00",
+ "run_utc": "2026-12-17T12:17:36+00:00",
  "chains": {
   "shufersal": {
    "ok": true,
@@ -22,13 +22,13 @@
    "ok": true,
    "price_file": "PriceFull7290873255550-000-014-20261217-004005.gz",
    "promo_file": "PromoFull7290873255550-000-014-20261217-004005.gz",
-   "basket_items": 94,
-   "found": 91,
+   "basket_items": 93,
+   "found": 90,
    "on_promo": 11
   },
   "carrefour": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x795254bd7cb0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))"
+   "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7dea23edffe0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))"
   }
  }
 }

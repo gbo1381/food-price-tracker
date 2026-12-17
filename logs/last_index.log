@@ -1,5 +1,162 @@
-days: 90 | latest index:
-    group       index   dod_pct  sub_items  coverage_permille
-178  food  104.140759 -0.062664         29             114.16
-179    fv  104.466330 -0.214875          2              23.74
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+/home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:93: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a.join(b, lsuffix="0", rsuffix="1", how="inner")
+days: 90
+     ym group  shelf  shelf_se  eff1  eff1_se  eff_all  eff_all_se  pairs  chains
+2026-10  food  -0.17      0.05  1.36     0.58     3.49        0.81    326       4
+2026-10    fv   2.58      1.18  1.72     1.61     1.72        1.61     45       4
+2026-11  food   0.11      0.19  0.48     0.28     1.53        0.45    238       3
+2026-11    fv   1.68      0.86  1.06     1.55     1.06        1.55     34       3
+2026-12  food   0.01      0.03 -0.41     0.45    -1.13        0.52    235       3
+2026-12    fv   0.99      1.13  0.84     1.99     0.84        1.99     31       3
+      רשת יום אחרון שנאסף  ימים חסרים ב-30 הימים האחרונים  מוצרים בסל  נמצאו ביום האחרון                 מצב
+carrefour      2026-10-21                              30          96                  0 לא נאסף ביום האחרון
+ ramilevy      2026-12-17                               3          95                 91                תקין
+shufersal      2026-12-17                               3          93                 82                תקין
+  tivtaam      2026-12-17                               3          93                 90                תקין
 workbook -> /home/runner/work/food-price-tracker/food-price-tracker/data/workbook/מעקב מחירי מזון.xlsx

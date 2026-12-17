@@ -25,6 +25,15 @@ for ch in sorted(basket.chain.unique()):
         continue
     msg = f"{ch}: not collected for {gap} day(s), last on {d['date'].max():%Y-%m-%d}"
     (alerts if gap == 1 or gap % 7 == 0 else notes).append(msg)
+# secondary stores of the wide basket: report, do not fail the run
+import json
+lj = ROOT / "data" / "latest.json"
+if lj.exists():
+    st = json.loads(lj.read_text(encoding="utf-8"))
+    for ch, info in st.get("chains", {}).items():
+        for store, si in (info.get("stores") or {}).items():
+            if not si.get("ok"):
+                notes.append(f"{ch} store {store}: not collected in the last run ({si.get('error', '')[:120]})")
 for n in notes:
     print("still missing -", n)
 if alerts:

@@ -1,9 +1,31 @@
 {
- "promos": 13759,
- "active": 13759,
- "open_to_all": 8125,
- "basket_hits": 60,
+ "promos": 13968,
+ "active": 13968,
+ "open_to_all": 8239,
+ "basket_hits": 58,
  "sample": [
+  {
+   "promo_desc": "אורז בסמטי פרימיום 1קג 2ב22.90",
+   "start": "2026-10-04T00:00:00.000",
+   "end": "2027-03-31T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 22.9,
+   "discount_rate": 17.63,
+   "barcode": "8904498502492"
+  },
+  {
+   "promo_desc": "אורז בסמטי פרימיום 1קג 2ב22.90",
+   "start": "2026-10-04T00:00:00.000",
+   "end": "2027-03-31T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 22.9,
+   "discount_rate": 17.63,
+   "barcode": "8906076271530"
+  },
   {
    "promo_desc": "פטריות חתוכות/שלמות רמי לוי 2ב8.90",
    "start": "2026-06-04T00:00:00.000",
@@ -47,28 +69,6 @@
    "discounted_price": 8.9,
    "discount_rate": 24.58,
    "barcode": "7290020661166"
-  },
-  {
-   "promo_desc": "פטריות חתוכות/שלמות רמי לוי 2ב8.90",
-   "start": "2026-06-04T00:00:00.000",
-   "end": "2027-01-02T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 2.0,
-   "discounted_price": 8.9,
-   "discount_rate": 9.18,
-   "barcode": "7290117260432"
-  },
-  {
-   "promo_desc": "תה ארל גריי 25יח רמילוי 2ב10.90",
-   "start": "2026-08-16T00:00:00.000",
-   "end": "2027-05-01T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 2.0,
-   "discounted_price": 10.9,
-   "discount_rate": 38.76,
-   "barcode": "7290018566916"
   }
  ]
 }

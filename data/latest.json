@@ -1,34 +1,34 @@
 {
- "date": "2026-12-16",
- "run_utc": "2026-12-16T15:35:46+00:00",
+ "date": "2026-12-17",
+ "run_utc": "2026-12-17T11:13:01+00:00",
  "chains": {
   "shufersal": {
    "ok": true,
-   "price_file": "PriceFull7290027600007-002-290-20261216-030111.gz",
-   "promo_file": "PromoFull7290027600007-002-290-20261216-030111.gz",
+   "price_file": "PriceFull7290027600007-002-290-20261217-030000.gz",
+   "promo_file": "PromoFull7290027600007-002-290-20261217-030000.gz",
    "basket_items": 93,
    "found": 82,
    "on_promo": 26
   },
   "ramilevy": {
    "ok": true,
-   "price_file": "PriceFull7290058140886-001-055-20261216-120020.gz",
-   "promo_file": "PromoFull7290058140886-001-055-20261216-120114.gz",
+   "price_file": "PriceFull7290058140886-001-055-20261217-060006.gz",
+   "promo_file": "PromoFull7290058140886-001-055-20261217-120110.gz",
    "basket_items": 95,
    "found": 91,
-   "on_promo": 39
+   "on_promo": 36
   },
   "tivtaam": {
    "ok": true,
-   "price_file": "PriceFull7290873255550-000-014-20261216-004004.gz",
-   "promo_file": "PromoFull7290873255550-000-014-20261216-004004.gz",
+   "price_file": "PriceFull7290873255550-000-014-20261217-004005.gz",
+   "promo_file": "PromoFull7290873255550-000-014-20261217-004005.gz",
    "basket_items": 94,
    "found": 91,
    "on_promo": 11
   },
   "carrefour": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7eaadfce7b00>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))"
+   "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x795254bd7cb0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=90)'))"
   }
  }
 }

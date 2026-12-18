@@ -1,14 +1,14 @@
-days: 91 | wide days (last two months): 1
+days: 92 | wide days (last two months): 2
 basket      ym group  shelf  shelf_se  eff1  eff1_se  eff_all  eff_all_se  pairs  chains  stores
 narrow 2026-10  food  -0.17      0.05  1.36     0.56     3.49        0.80    326       4       4
 narrow 2026-10    fv   2.58      1.18  1.72     1.55     1.72        1.55     45       4       4
 narrow 2026-11  food   0.11      0.19  0.48     0.31     1.53        0.51    238       3       3
 narrow 2026-11    fv   1.68      0.89  1.06     1.71     1.06        1.71     34       3       3
-narrow 2026-12  food   0.01      0.03 -0.41     0.41    -1.13        0.46    235       3       3
-narrow 2026-12    fv   0.99      1.17  0.84     1.95     0.84        1.95     31       3       3
+narrow 2026-12  food   0.01      0.03 -0.41     0.41    -1.14        0.46    235       3       3
+narrow 2026-12    fv   1.15      1.21  0.94     2.06     0.94        2.06     31       3       3
       רשת יום אחרון שנאסף  ימים חסרים ב-30 הימים האחרונים  מוצרים בסל המקורי  נמצאו ביום האחרון  סניפים בסל הרחב ביום האחרון  מוצרים בסל הרחב ביום האחרון                 מצב
 carrefour      2026-10-21                              30                 96                  0                            0                            0 לא נאסף ביום האחרון
- ramilevy      2026-12-17                               3                 95                 91                            4                        27656                תקין
-shufersal      2026-12-17                               3                 93                 82                            4                        20376                תקין
-  tivtaam      2026-12-17                               3                 93                 90                            3                        37636                תקין
+ ramilevy      2026-12-18                               3                 95                 91                            4                        27654                תקין
+shufersal      2026-12-18                               3                 93                 82                            4                        20349                תקין
+  tivtaam      2026-12-18                               3                 93                 90                            3                        37658                תקין
 workbook -> /home/runner/work/food-price-tracker/food-price-tracker/data/workbook/מעקב מחירי מזון.xlsx

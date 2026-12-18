@@ -1,9 +1,20 @@
 {
- "promos": 14302,
- "active": 14302,
- "open_to_all": 8294,
+ "promos": 14403,
+ "active": 14403,
+ "open_to_all": 8395,
  "basket_hits": 58,
  "sample": [
+  {
+   "promo_desc": "שום יבש ב2.9 מוגבל ל3",
+   "start": "2026-12-18T09:48:00.000",
+   "end": "2026-12-19T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 1.0,
+   "discounted_price": 2.9,
+   "discount_rate": 40.82,
+   "barcode": "7290000000133"
+  },
   {
    "promo_desc": "אננס מובחר ב10.9 מוגבל ל3",
    "start": "2026-12-17T13:48:00.000",
@@ -58,17 +69,6 @@
    "discounted_price": 29.9,
    "discount_rate": 25.06,
    "barcode": "7290121042444"
-  },
-  {
-   "promo_desc": "גביע קידוש + תחתית מהודר ב29.90 ש ח",
-   "start": "2025-09-15T00:00:00.000",
-   "end": "2027-01-31T23:59:00.000",
-   "clubs": "0",
-   "is_coupon": "0",
-   "min_qty": 1.0,
-   "discounted_price": 29.9,
-   "discount_rate": 50.08,
-   "barcode": "7290121042451"
   }
  ]
 }

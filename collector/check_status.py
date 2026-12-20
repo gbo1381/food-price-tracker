@@ -26,7 +26,10 @@ for ch in sorted(basket.chain.unique()):
     if gap == 0:
         continue
     msg = f"{ch}: not collected for {gap} day(s), last on {d['date'].max():%Y-%m-%d}"
-    first = 2 if ch in LOCAL else 1  # a chain collected on Guy's PC may simply not have run yet today
+    # a chain collected on Guy's PC may simply not have run yet today; a cloud chain is given one day
+    # of grace too, because url.publishedprices.co.il refuses connections on the odd morning and
+    # usually collects again the next day -- a one-day transient should not send a failure e-mail.
+    first = 3 if ch in LOCAL else 2
     if gap < first:
         continue
     (alerts if gap == first or gap % 7 == 0 else notes).append(msg)

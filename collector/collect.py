@@ -216,6 +216,12 @@ REGIONS = {
               r"עפולה|טבריה|צפת|יקנעם|מגדל העמק|בית שאן|קצרין|מעלות|שפרעם|חדרה|זכרון|פרדס חנה|עתלית|יוקנעם",
               {"4000", "6800", "9500", "8200", "9600", "2500", "2100", "7600", "9100", "1139", "1061", "7300",
                "7700", "6700", "8000", "240", "874", "9200", "4100", "1063", "6500"}),
+    # center = Gush Dan / Tel Aviv metro; codes are best-effort CBS locality codes (text match is primary)
+    "center": (r"תל ?אביב|ת\"א|יפו|רמת גן|גבעתיים|בני ברק|בני-ברק|חולון|בת ים|ראשון לציון|ראשל\"צ|"
+               r"פתח ?תקו?וה|פ\"ת|אור יהודה|יהוד|קרית אונו|קריית אונו|גבעת שמואל|אזור|גני תקווה",
+               {"5000", "8600", "6300", "6100", "6600", "6200", "8300", "7900"}),
+    "sharon": (r"נתניה|כפר סבא|כפ\"ס|רעננה|הרצלי?ה|הוד השרון|רמת השרון|אבן יהודה|כפר יונה|קדימה|צורן|תל מונד|פרדסיה|רמת ?השרון",
+               {"7400", "6900", "8700", "6400", "9700"}),
     "south": (r"באר שבע|ב\"ש|אשדוד|אשקלון|קרית גת|קריית גת|נתיבות|אופקים|שדרות|דימונה|ערד|אילת|ירוחם|רהט|מצפה רמון|קרית מלאכי|יבנה",
               {"9000", "70", "7100", "2630", "246", "31", "1031", "2200", "2560", "2600", "831", "1161", "99", "1034", "2660"}),
 }
@@ -244,7 +250,8 @@ def store_list(ch: dict, ad) -> list[int]:
     if not ch.get("auto_regions"):
         return [main]
     sel = json.loads(SEL_FILE.read_text(encoding="utf-8")) if SEL_FILE.exists() else {}
-    if ch["chain"] in sel:
+    # re-select when an old pin has fewer than the 5 geographically spread stores we now sample
+    if ch["chain"] in sel and len(sel[ch["chain"]]) >= 5:
         return [int(x) for x in sel[ch["chain"]]]
     try:
         _, stores = with_budget(300, download_kind, ad, "Stores", 0)
@@ -263,6 +270,8 @@ def store_list(ch: dict, ad) -> list[int]:
         main_reg = sdf.loc[sdf.store_id == main, "region"]
         main_reg = main_reg.iloc[0] if len(main_reg) else None
         for reg in REGIONS:
+            if len(chosen) >= 5:  # main + 4 regions = 5 stores in geographic spread
+                break
             if reg == main_reg:  # the main store already covers this area
                 continue
             c = sdf[(sdf.region == reg) & sdf.pricefull_size.notna() & (sdf.store_id != main)]

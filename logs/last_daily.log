@@ -1,15 +1,68 @@
-10:16:07 === mode daily ===
-10:16:10   shufersal: PriceFull PriceFull7290027600007-002-290-20261219-030000.gz -> 9063 rows
-10:16:11   shufersal: PromoFull PromoFull7290027600007-002-290-20261219-030000.gz -> 10216 rows
-10:16:13   shufersal: PriceFull PriceFull7290027600007-002-260-20261219-030000.gz -> 8928 rows
-10:16:14   shufersal: PromoFull PromoFull7290027600007-002-260-20261219-030000.gz -> 10140 rows
-10:16:15   shufersal: PriceFull PriceFull7290027600007-002-359-20261219-030000.gz -> 8332 rows
-10:16:16   shufersal: PromoFull PromoFull7290027600007-002-359-20261219-030000.gz -> 9924 rows
-10:16:17   shufersal: PriceFull PriceFull7290027600007-002-065-20261219-030000.gz -> 8207 rows
-10:16:18   shufersal: PromoFull PromoFull7290027600007-002-065-20261219-030000.gz -> 9716 rows
-10:17:20   ramilevy: PriceFull PriceFull7290058140886-001-055-20261219-120030.gz -> 14388 rows
-10:17:41   ramilevy: PromoFull PromoFull7290058140886-001-055-20261219-120133.gz -> 14285 rows
-10:18:24 ramilevy store 5: daily FAILED 'NoneType' object has no attribute 'iter'
+10:22:07 === mode daily ===
+10:22:10   shufersal: PriceFull PriceFull7290027600007-002-290-20261220-030000.gz -> 9063 rows
+10:22:11   shufersal: PromoFull PromoFull7290027600007-002-290-20261220-030000.gz -> 10246 rows
+10:22:13   shufersal: PriceFull PriceFull7290027600007-002-260-20261220-030000.gz -> 8928 rows
+10:22:14   shufersal: PromoFull PromoFull7290027600007-002-260-20261220-030000.gz -> 10268 rows
+10:22:15   shufersal: PriceFull PriceFull7290027600007-002-359-20261220-030000.gz -> 8332 rows
+10:22:16   shufersal: PromoFull PromoFull7290027600007-002-359-20261220-030000.gz -> 9952 rows
+10:22:18   shufersal: PriceFull PriceFull7290027600007-002-065-20261220-030000.gz -> 8207 rows
+10:22:18   shufersal: PromoFull PromoFull7290027600007-002-065-20261220-030000.gz -> 9747 rows
+10:23:45 ramilevy store 55: daily FAILED HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 267, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+
+During handling of the above exception, another exception occurred:
+
 Traceback (most recent call last):
   File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 335, in mode_daily
     fp, prices = with_budget(600, download_kind, ad, "PriceFull", store)
@@ -17,21 +70,82 @@ Traceback (most recent call last):
   File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 82, in with_budget
     return fn(*a, **k)
            ^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 118, in download_kind
-    rows = parse_prices(xml) if kind.startswith("Price") else parse_promos(xml)
-           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 110, in parse_prices
-    for it in _iter(root, "Item"):
-              ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 70, in _iter
-    for c in el.iter():
-             ^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'iter'
-10:19:16   ramilevy: PriceFull PriceFull7290058140886-001-036-20261219-120011.gz -> 14256 rows
-10:19:50   ramilevy: PromoFull PromoFull7290058140886-001-036-20261219-120112.gz -> 13832 rows
-10:20:59   ramilevy: PriceFull PriceFull7290058140886-001-009-20261219-120006.gz -> 13978 rows
-10:21:21   ramilevy: PromoFull PromoFull7290058140886-001-009-20261219-120056.gz -> 14470 rows
-10:22:25 tivtaam store 14: daily FAILED 'NoneType' object has no attribute 'iter'
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 108, in download_kind
+    files = ad.list_files(kind, store_id=store_id) if kind != "Stores" else ad.list_files(kind)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 433, in list_files
+    self.login()
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 382, in login
+    r = self.s.get(f"{self.BASE}/login", timeout=TIMEOUT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+10:25:15 ramilevy store 5: daily FAILED HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 267, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+
+During handling of the above exception, another exception occurred:
+
 Traceback (most recent call last):
   File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 335, in mode_daily
     fp, prices = with_budget(600, download_kind, ad, "PriceFull", store)
@@ -39,17 +153,82 @@ Traceback (most recent call last):
   File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 82, in with_budget
     return fn(*a, **k)
            ^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 118, in download_kind
-    rows = parse_prices(xml) if kind.startswith("Price") else parse_promos(xml)
-           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 110, in parse_prices
-    for it in _iter(root, "Item"):
-              ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 70, in _iter
-    for c in el.iter():
-             ^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'iter'
-10:23:08 tivtaam store 12: daily FAILED 'NoneType' object has no attribute 'iter'
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 108, in download_kind
+    files = ad.list_files(kind, store_id=store_id) if kind != "Stores" else ad.list_files(kind)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 433, in list_files
+    self.login()
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 382, in login
+    r = self.s.get(f"{self.BASE}/login", timeout=TIMEOUT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+10:26:40 ramilevy store 36: daily FAILED HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 267, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+
+During handling of the above exception, another exception occurred:
+
 Traceback (most recent call last):
   File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 335, in mode_daily
     fp, prices = with_budget(600, download_kind, ad, "PriceFull", store)
@@ -57,17 +236,82 @@ Traceback (most recent call last):
   File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 82, in with_budget
     return fn(*a, **k)
            ^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 118, in download_kind
-    rows = parse_prices(xml) if kind.startswith("Price") else parse_promos(xml)
-           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 110, in parse_prices
-    for it in _iter(root, "Item"):
-              ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 70, in _iter
-    for c in el.iter():
-             ^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'iter'
-10:24:02 tivtaam store 15: daily FAILED 'NoneType' object has no attribute 'iter'
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 108, in download_kind
+    files = ad.list_files(kind, store_id=store_id) if kind != "Stores" else ad.list_files(kind)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 433, in list_files
+    self.login()
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 382, in login
+    r = self.s.get(f"{self.BASE}/login", timeout=TIMEOUT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+10:28:07 ramilevy store 9: daily FAILED HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 267, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+
+During handling of the above exception, another exception occurred:
+
 Traceback (most recent call last):
   File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 335, in mode_daily
     fp, prices = with_budget(600, download_kind, ad, "PriceFull", store)
@@ -75,15 +319,274 @@ Traceback (most recent call last):
   File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 82, in with_budget
     return fn(*a, **k)
            ^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 118, in download_kind
-    rows = parse_prices(xml) if kind.startswith("Price") else parse_promos(xml)
-           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 110, in parse_prices
-    for it in _iter(root, "Item"):
-              ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 70, in _iter
-    for c in el.iter():
-             ^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'iter'
-10:24:02 daily: 2026-12.csv now 4416 rows
-10:24:02 {"date": "2026-12-19", "run_utc": "2026-12-19T10:16:07+00:00", "chains": {"shufersal": {"ok": true, "date": "2026-12-19", "price_file": "PriceFull7290027600007-002-290-20261219-030000.gz", "promo_file": "PromoFull7290027600007-002-290-20261219-030000.gz", "basket_items": 93, "found": 82, "on_promo": 26, "stores": {"290": {"ok": true, "date": "2026-12-19", "price_file": "PriceFull7290027600007-002-290-20261219-030000.gz", "items": 5270}, "260": {"ok": true, "date": "2026-12-19", "price_file": "PriceFull7290027600007-002-260-20261219-030000.gz", "items": 5204}, "359": {"ok": true, "date": "2026-12-19", "price_file": "PriceFull7290027600007-002-359-20261219-030000.gz", "items": 5008}, "65": {"ok": true, "date": "2026-12-19", "price_file": "PriceFull7290027600007-002-065-20261219-030000.gz", "items": 4864}}}, "ramilevy": {"ok": true, "date": "2026-12-19", "price_file": "PriceFull7290058140886-001-055-20261219-120030.gz", "promo_file": "PromoFull7290058140886-001-055-20261219-120133.gz", "basket_items": 95, "found": 91, "on_promo": 36, "stores": {"55": {"ok": true, "date": "2026-12-19", "price_file": "PriceFull7290058140886-001-055-20261219-120030.gz", "items": 6886}, "5": {"ok": false, "error": "'NoneType' object has no attribute 'iter'"}, "36": {"ok": true, "date": "2026-12-19", "price_file": "PriceFull7290058140886-001-036-20261219-120011.gz", "items": 6878}, "9": {"ok": true, "date": "2026-12-19", "price_file": "PriceFull7290058140886-001-009-20261219-120006.gz", "items": 6774}}}, "tivtaam": {"ok": false, "error": "'NoneType' object has no attribute 'iter'", "stores": {"14": {"ok": false, "error": "'NoneType' object has no attribute 'iter'"}, "12": {"ok": false, "error": "'NoneType' object has no attribute 'iter'"}, "15": {"ok": false, "error": "'NoneType' object has no attribute 'iter'"}}}}}
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 108, in download_kind
+    files = ad.list_files(kind, store_id=store_id) if kind != "Stores" else ad.list_files(kind)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 433, in list_files
+    self.login()
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 382, in login
+    r = self.s.get(f"{self.BASE}/login", timeout=TIMEOUT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+10:29:34 tivtaam store 14: daily FAILED HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 267, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 335, in mode_daily
+    fp, prices = with_budget(600, download_kind, ad, "PriceFull", store)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 82, in with_budget
+    return fn(*a, **k)
+           ^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 108, in download_kind
+    files = ad.list_files(kind, store_id=store_id) if kind != "Stores" else ad.list_files(kind)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 433, in list_files
+    self.login()
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 382, in login
+    r = self.s.get(f"{self.BASE}/login", timeout=TIMEOUT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+10:30:59 tivtaam store 12: daily FAILED HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 267, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 335, in mode_daily
+    fp, prices = with_budget(600, download_kind, ad, "PriceFull", store)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 82, in with_budget
+    return fn(*a, **k)
+           ^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 108, in download_kind
+    files = ad.list_files(kind, store_id=store_id) if kind != "Stores" else ad.list_files(kind)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 433, in list_files
+    self.login()
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 382, in login
+    r = self.s.get(f"{self.BASE}/login", timeout=TIMEOUT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+10:32:26 tivtaam store 15: daily FAILED HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 267, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 335, in mode_daily
+    fp, prices = with_budget(600, download_kind, ad, "PriceFull", store)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 82, in with_budget
+    return fn(*a, **k)
+           ^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 108, in download_kind
+    files = ad.list_files(kind, store_id=store_id) if kind != "Stores" else ad.list_files(kind)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 433, in list_files
+    self.login()
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 382, in login
+    r = self.s.get(f"{self.BASE}/login", timeout=TIMEOUT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError("HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+10:32:26 daily: 2026-12.csv now 4509 rows
+10:32:26 {"date": "2026-12-20", "run_utc": "2026-12-20T10:22:07+00:00", "chains": {"shufersal": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-002-290-20261220-030000.gz", "promo_file": "PromoFull7290027600007-002-290-20261220-030000.gz", "basket_items": 93, "found": 82, "on_promo": 26, "stores": {"290": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-002-290-20261220-030000.gz", "items": 5270}, "260": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-002-260-20261220-030000.gz", "items": 5204}, "359": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-002-359-20261220-030000.gz", "items": 5008}, "65": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-002-065-20261220-030000.gz", "items": 4864}}}, "ramilevy": {"ok": false, "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))", "stores": {"55": {"ok": false, "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"}, "5": {"ok": false, "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"}, "36": {"ok": false, "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"}, "9": {"ok": false, "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"}}}, "tivtaam": {"ok": false, "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))", "stores": {"14": {"ok": false, "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"}, "12": {"ok": false, "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"}, "15": {"ok": false, "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"}}}}}

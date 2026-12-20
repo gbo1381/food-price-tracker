@@ -1,90 +1,79 @@
 {
- "date": "2026-12-19",
- "run_utc": "2026-12-19T10:16:07+00:00",
+ "date": "2026-12-20",
+ "run_utc": "2026-12-20T10:22:07+00:00",
  "chains": {
   "shufersal": {
    "ok": true,
-   "date": "2026-12-19",
-   "price_file": "PriceFull7290027600007-002-290-20261219-030000.gz",
-   "promo_file": "PromoFull7290027600007-002-290-20261219-030000.gz",
+   "date": "2026-12-20",
+   "price_file": "PriceFull7290027600007-002-290-20261220-030000.gz",
+   "promo_file": "PromoFull7290027600007-002-290-20261220-030000.gz",
    "basket_items": 93,
    "found": 82,
    "on_promo": 26,
    "stores": {
     "290": {
      "ok": true,
-     "date": "2026-12-19",
-     "price_file": "PriceFull7290027600007-002-290-20261219-030000.gz",
+     "date": "2026-12-20",
+     "price_file": "PriceFull7290027600007-002-290-20261220-030000.gz",
      "items": 5270
     },
     "260": {
      "ok": true,
-     "date": "2026-12-19",
-     "price_file": "PriceFull7290027600007-002-260-20261219-030000.gz",
+     "date": "2026-12-20",
+     "price_file": "PriceFull7290027600007-002-260-20261220-030000.gz",
      "items": 5204
     },
     "359": {
      "ok": true,
-     "date": "2026-12-19",
-     "price_file": "PriceFull7290027600007-002-359-20261219-030000.gz",
+     "date": "2026-12-20",
+     "price_file": "PriceFull7290027600007-002-359-20261220-030000.gz",
      "items": 5008
     },
     "65": {
      "ok": true,
-     "date": "2026-12-19",
-     "price_file": "PriceFull7290027600007-002-065-20261219-030000.gz",
+     "date": "2026-12-20",
+     "price_file": "PriceFull7290027600007-002-065-20261220-030000.gz",
      "items": 4864
     }
    }
   },
   "ramilevy": {
-   "ok": true,
-   "date": "2026-12-19",
-   "price_file": "PriceFull7290058140886-001-055-20261219-120030.gz",
-   "promo_file": "PromoFull7290058140886-001-055-20261219-120133.gz",
-   "basket_items": 95,
-   "found": 91,
-   "on_promo": 36,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
    "stores": {
     "55": {
-     "ok": true,
-     "date": "2026-12-19",
-     "price_file": "PriceFull7290058140886-001-055-20261219-120030.gz",
-     "items": 6886
+     "ok": false,
+     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
     },
     "5": {
      "ok": false,
-     "error": "'NoneType' object has no attribute 'iter'"
+     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
     },
     "36": {
-     "ok": true,
-     "date": "2026-12-19",
-     "price_file": "PriceFull7290058140886-001-036-20261219-120011.gz",
-     "items": 6878
+     "ok": false,
+     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
     },
     "9": {
-     "ok": true,
-     "date": "2026-12-19",
-     "price_file": "PriceFull7290058140886-001-009-20261219-120006.gz",
-     "items": 6774
+     "ok": false,
+     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
     }
    }
   },
   "tivtaam": {
    "ok": false,
-   "error": "'NoneType' object has no attribute 'iter'",
+   "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
    "stores": {
     "14": {
      "ok": false,
-     "error": "'NoneType' object has no attribute 'iter'"
+     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
     },
     "12": {
      "ok": false,
-     "error": "'NoneType' object has no attribute 'iter'"
+     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
     },
     "15": {
      "ok": false,
-     "error": "'NoneType' object has no attribute 'iter'"
+     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
     }
    }
   }

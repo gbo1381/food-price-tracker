@@ -1,8 +1,8 @@
 {
   "chains": [
-    {"chain": "shufersal", "display": "שופרסל דיל: פ\"ת יכין סנטר (ראשי), ירושלים קניון תלפיות, חיפה גרנד קניון, באר שבע צ׳ורלי", "store_id": 290, "store_ids": [290, 260, 359, 65]},
+    {"chain": "shufersal", "display": "שופרסל דיל (ראשי 290 — פ\"ת יכין סנטר; + 4 סניפים בפיזור ארצי)", "store_id": 290, "auto_regions": true},
     {"chain": "ramilevy", "display": "רמי לוי", "platform": "publishedprices", "username": "RamiLevi", "store_id": 55, "auto_regions": true},
     {"chain": "tivtaam", "display": "טיב טעם", "platform": "publishedprices", "username": "TivTaam", "store_id": 14, "auto_regions": true},
-    {"chain": "carrefour", "display": "קרפור סניף 9", "store_id": 9, "where": "local"}
+    {"chain": "carrefour", "display": "קרפור (ראשי 9; + 4 סניפים בפיזור ארצי)", "store_id": 9, "where": "local", "auto_regions": true}
   ]
 }

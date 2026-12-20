@@ -1,7 +1,9 @@
-Traceback (most recent call last):
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 36, in <module>
-    from sources import (  # noqa: E402
-  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 380
-    m = re.search(q�name="csrftoken"\s+content="([^"]+)"', html) or re.search(r'csrftoken["\']?\s*[:=]\s*["\']([^"\']+)', html)
-                   ^
-SyntaxError: invalid character '�' (U+FFFD)
+12:41:44 === mode daily ===
+12:41:47   shufersal: PriceFull PriceFull7290027600007-002-290-20261220-030000.gz -> 9063 rows
+12:41:48   shufersal: PromoFull PromoFull7290027600007-002-290-20261220-030000.gz -> 10246 rows
+12:41:49   shufersal: PriceFull PriceFull7290027600007-002-260-20261220-030000.gz -> 8928 rows
+12:41:50   shufersal: PromoFull PromoFull7290027600007-002-260-20261220-030000.gz -> 10268 rows
+12:41:51   shufersal: PriceFull PriceFull7290027600007-002-359-20261220-030000.gz -> 8332 rows
+12:41:52   shufersal: PromoFull PromoFull7290027600007-002-359-20261220-030000.gz -> 9952 rows
+12:41:53   shufersal: PriceFull PriceFull7290027600007-002-065-20261220-030000.gz -> 8207 rows
+12:41:53   shufersal: PromoFull PromoFull7290027600007-002-065-20261220-030000.gz -> 9747 rows

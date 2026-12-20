@@ -14,7 +14,9 @@ from __future__ import annotations
 import gzip
 import io
 import json
+import random
 import re
+import time
 import zipfile
 from datetime import datetime, date
 from typing import Iterable
@@ -375,10 +377,10 @@ class PublishedPrices:
         self._logged = False
 
     def _csrf(self, html: str) -> str | None:
-        m = re.search(r'name="csrftoken"\s+content="([^"]+)"', html) or re.search(r'csrftoken["\']?\s*[:=]\s*["\']([^"\']+)', html)
+        m = re.search(q�name="csrftoken"\s+content="([^"]+)"', html) or re.search(r'csrftoken["\']?\s*[:=]\s*["\']([^"\']+)', html)
         return m.group(1) if m else None
 
-    def login(self):
+    def _login_once(self):
         r = self.s.get(f"{self.BASE}/login", timeout=TIMEOUT)
         r.raise_for_status()
         tok = self._csrf(r.text)
@@ -391,6 +393,28 @@ class PublishedPrices:
         if not self.token:
             raise RuntimeError(f"{self.chain}: login failed (no csrf token after login)")
         self._logged = True
+
+    def login(self, attempts: int = 5):
+        """Log in, riding out the portal's intermittent refused/dropped connections.
+
+        url.publishedprices.co.il often refuses or drops TCP connections for a few minutes at a time
+        during the 02:00-07:00 publishing window (the GitHub runner then sees "Max retries exceeded ...
+        NewConnectionError" on GET /login). The per-request urllib3 retry (~75 s) is too short for that,
+        so wrap the whole login in a minute-scale retry with jitter. A fresh Session is used on each
+        attempt so a half-open connection from a failed try is not reused."""
+        last = None
+        for i in range(attempts):
+            try:
+                self._login_once()
+                return
+            except Exception as e:  # noqa
+                last = e
+                self._logged = False
+                self.s = _session()  # drop any poisoned connection pool
+                if i < attempts - 1:
+                    wait = min(30 * (i + 1), 90) + random.uniform(0, 15)  # 30,60,90,90s + jitter
+                    time.sleep(wait)
+        raise RuntimeError(f"{self.chain}: login failed after {attempts} attempts ({last})")
 
     def _raw_dir(self, kind: str = "") -> dict:
         data = {

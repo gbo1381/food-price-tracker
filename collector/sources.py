@@ -377,7 +377,7 @@ class PublishedPrices:
         self._logged = False
 
     def _csrf(self, html: str) -> str | None:
-        m = re.search(q�name="csrftoken"\s+content="([^"]+)"', html) or re.search(r'csrftoken["\']?\s*[:=]\s*["\']([^"\']+)', html)
+        m = re.search(r'name="csrftoken"\s+content="([^"]+)"', html) or re.search(r'csrftoken["\']?\s*[:=]\s*["\']([^"\']+)', html)
         return m.group(1) if m else None
 
     def _login_once(self):

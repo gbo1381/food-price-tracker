@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "run_utc": "2026-12-20T12:26:33+00:00",
+ "run_utc": "2026-12-20T18:30:49+00:00",
  "chains": {
   "shufersal": {
    "ok": true,
@@ -17,63 +17,63 @@
      "price_file": "PriceFull7290027600007-002-290-20261220-030000.gz",
      "items": 5270
     },
-    "260": {
+    "176": {
      "ok": true,
      "date": "2026-12-20",
-     "price_file": "PriceFull7290027600007-002-260-20261220-030000.gz",
-     "items": 5204
+     "price_file": "PriceFull7290027600007-003-176-20261220-030000.gz",
+     "items": 5870
     },
-    "359": {
+    "128": {
      "ok": true,
      "date": "2026-12-20",
-     "price_file": "PriceFull7290027600007-002-359-20261220-030000.gz",
-     "items": 5008
+     "price_file": "PriceFull7290027600007-002-128-20261220-030000.gz",
+     "items": 5410
     },
-    "65": {
+    "135": {
      "ok": true,
      "date": "2026-12-20",
-     "price_file": "PriceFull7290027600007-002-065-20261220-030000.gz",
-     "items": 4864
+     "price_file": "PriceFull7290027600007-008-135-20261220-030000.gz",
+     "items": 5335
     }
    }
   },
   "ramilevy": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
+   "error": "'name'",
    "stores": {
     "55": {
      "ok": false,
-     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+     "error": "'name'"
     },
     "5": {
      "ok": false,
-     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+     "error": "'name'"
     },
     "36": {
      "ok": false,
-     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+     "error": "'name'"
     },
     "9": {
      "ok": false,
-     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+     "error": "'name'"
     }
    }
   },
   "tivtaam": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
+   "error": "'name'",
    "stores": {
     "14": {
      "ok": false,
-     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+     "error": "'name'"
     },
     "12": {
      "ok": false,
-     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+     "error": "'name'"
     },
     "15": {
      "ok": false,
-     "error": "HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by NewConnectionError(\"HTTPSConnection(host='url.publishedprices.co.il', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+     "error": "'name'"
     }
    }
   }

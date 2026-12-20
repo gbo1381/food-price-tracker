@@ -1,9 +1,125 @@
-12:41:44 === mode daily ===
-12:41:47   shufersal: PriceFull PriceFull7290027600007-002-290-20261220-030000.gz -> 9063 rows
-12:41:48   shufersal: PromoFull PromoFull7290027600007-002-290-20261220-030000.gz -> 10246 rows
-12:41:49   shufersal: PriceFull PriceFull7290027600007-002-260-20261220-030000.gz -> 8928 rows
-12:41:50   shufersal: PromoFull PromoFull7290027600007-002-260-20261220-030000.gz -> 10268 rows
-12:41:51   shufersal: PriceFull PriceFull7290027600007-002-359-20261220-030000.gz -> 8332 rows
-12:41:52   shufersal: PromoFull PromoFull7290027600007-002-359-20261220-030000.gz -> 9952 rows
-12:41:53   shufersal: PriceFull PriceFull7290027600007-002-065-20261220-030000.gz -> 8207 rows
-12:41:53   shufersal: PromoFull PromoFull7290027600007-002-065-20261220-030000.gz -> 9747 rows
+18:30:49 === mode daily ===
+18:30:50   shufersal: Stores Stores7290027600007-000-20261220-020.gz -> 417 rows
+18:30:52 shufersal: sampled stores [290, 176, 128, 135]
+18:30:54   shufersal: PriceFull PriceFull7290027600007-002-290-20261220-030000.gz -> 9063 rows
+18:30:54   shufersal: PromoFull PromoFull7290027600007-002-290-20261220-030000.gz -> 10246 rows
+18:30:57   shufersal: PriceFull PriceFull7290027600007-003-176-20261220-030000.gz -> 10429 rows
+18:30:57   shufersal: PromoFull PromoFull7290027600007-003-176-20261220-030000.gz -> 1692 rows
+18:30:59   shufersal: PriceFull PriceFull7290027600007-002-128-20261220-030000.gz -> 9393 rows
+18:30:59   shufersal: PromoFull PromoFull7290027600007-002-128-20261220-030000.gz -> 10529 rows
+18:31:01   shufersal: PriceFull PriceFull7290027600007-008-135-20261220-030000.gz -> 9186 rows
+18:31:02   shufersal: PromoFull PromoFull7290027600007-008-135-20261220-030000.gz -> 10403 rows
+18:59:45   ramilevy: no PriceFull file for store 55
+18:59:45   ramilevy: no PromoFull file for store 55
+18:59:45 ramilevy store 55: daily FAILED 'name'
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 340, in mode_daily
+    wobs = wide_obs(name, store, day, df)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 292, in wide_obs
+    cls = [classify(n, w, b) for n, w, b in zip(df["name"], df["is_weighted"], df["barcode"])]
+                                                ~~^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'name'
+18:59:45   ramilevy: no PriceFull file for store 5
+18:59:46   ramilevy: no PromoFull file for store 5
+18:59:46 ramilevy store 5: daily FAILED 'name'
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 340, in mode_daily
+    wobs = wide_obs(name, store, day, df)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 292, in wide_obs
+    cls = [classify(n, w, b) for n, w, b in zip(df["name"], df["is_weighted"], df["barcode"])]
+                                                ~~^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'name'
+18:59:46   ramilevy: no PriceFull file for store 36
+18:59:46   ramilevy: no PromoFull file for store 36
+18:59:46 ramilevy store 36: daily FAILED 'name'
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 340, in mode_daily
+    wobs = wide_obs(name, store, day, df)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 292, in wide_obs
+    cls = [classify(n, w, b) for n, w, b in zip(df["name"], df["is_weighted"], df["barcode"])]
+                                                ~~^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'name'
+18:59:47   ramilevy: no PriceFull file for store 9
+18:59:47   ramilevy: no PromoFull file for store 9
+18:59:47 ramilevy store 9: daily FAILED 'name'
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 340, in mode_daily
+    wobs = wide_obs(name, store, day, df)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 292, in wide_obs
+    cls = [classify(n, w, b) for n, w, b in zip(df["name"], df["is_weighted"], df["barcode"])]
+                                                ~~^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'name'
+18:59:49   tivtaam: no PriceFull file for store 14
+18:59:49   tivtaam: no PromoFull file for store 14
+18:59:49 tivtaam store 14: daily FAILED 'name'
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 340, in mode_daily
+    wobs = wide_obs(name, store, day, df)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 292, in wide_obs
+    cls = [classify(n, w, b) for n, w, b in zip(df["name"], df["is_weighted"], df["barcode"])]
+                                                ~~^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'name'
+18:59:49   tivtaam: no PriceFull file for store 12
+18:59:50   tivtaam: no PromoFull file for store 12
+18:59:50 tivtaam store 12: daily FAILED 'name'
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 340, in mode_daily
+    wobs = wide_obs(name, store, day, df)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 292, in wide_obs
+    cls = [classify(n, w, b) for n, w, b in zip(df["name"], df["is_weighted"], df["barcode"])]
+                                                ~~^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'name'
+18:59:50   tivtaam: no PriceFull file for store 15
+18:59:50   tivtaam: no PromoFull file for store 15
+18:59:50 tivtaam store 15: daily FAILED 'name'
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 340, in mode_daily
+    wobs = wide_obs(name, store, day, df)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 292, in wide_obs
+    cls = [classify(n, w, b) for n, w, b in zip(df["name"], df["is_weighted"], df["barcode"])]
+                                                ~~^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'name'
+18:59:50 daily: 2026-12.csv now 4509 rows
+18:59:50 {"date": "2026-12-20", "run_utc": "2026-12-20T18:30:49+00:00", "chains": {"shufersal": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-002-290-20261220-030000.gz", "promo_file": "PromoFull7290027600007-002-290-20261220-030000.gz", "basket_items": 93, "found": 82, "on_promo": 26, "stores": {"290": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-002-290-20261220-030000.gz", "items": 5270}, "176": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-003-176-20261220-030000.gz", "items": 5870}, "128": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-002-128-20261220-030000.gz", "items": 5410}, "135": {"ok": true, "date": "2026-12-20", "price_file": "PriceFull7290027600007-008-135-20261220-030000.gz", "items": 5335}}}, "ramilevy": {"ok": false, "error": "'name'", "stores": {"55": {"ok": false, "error": "'name'"}, "5": {"ok": false, "error": "'name'"}, "36": {"ok": false, "error": "'name'"}, "9": {"ok": false, "error": "'name'"}}}, "tivtaam": {"ok": false, "error": "'name'", "stores": {"14": {"ok": false, "error": "'name'"}, "12": {"ok": false, "error": "'name'"}, "15": {"ok": false, "error": "'name'"}}}}}

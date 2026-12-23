@@ -1,27 +1,27 @@
-12:00:07 === mode daily ===
-12:00:09   shufersal: PriceFull PriceFull7290027600007-002-290-20261222-030000.gz -> 9063 rows
-12:00:10   shufersal: PromoFull PromoFull7290027600007-002-290-20261222-030000.gz -> 11059 rows
-12:00:12   shufersal: PriceFull PriceFull7290027600007-003-176-20261222-030000.gz -> 10435 rows
-12:00:12   shufersal: PromoFull PromoFull7290027600007-003-176-20261222-030000.gz -> 1712 rows
-12:00:14   shufersal: PriceFull PriceFull7290027600007-002-128-20261222-030000.gz -> 9391 rows
-12:00:15   shufersal: PromoFull PromoFull7290027600007-002-128-20261222-030000.gz -> 11341 rows
-12:00:16   shufersal: PriceFull PriceFull7290027600007-002-249-20261222-030000.gz -> 8951 rows
-12:00:17   shufersal: PromoFull PromoFull7290027600007-002-249-20261222-030000.gz -> 11093 rows
-12:00:19   shufersal: PriceFull PriceFull7290027600007-008-135-20261222-030000.gz -> 9185 rows
-12:00:19   shufersal: PromoFull PromoFull7290027600007-008-135-20261222-030000.gz -> 11222 rows
-12:00:26   ramilevy: no Stores file for store 0
-12:00:31 ramilevy: store selection FAILED ('DataFrame' object has no attribute 'store_id'); main store only this run
-12:00:57   ramilevy: PriceFull PriceFull7290058140886-001-055-20261222-001015.gz -> 14360 rows
-12:01:12   ramilevy: PromoFull PromoFull7290058140886-001-055-20261222-001113.gz -> 14187 rows
-12:01:18   tivtaam: Stores Stores7290873255550-000-20261222-050503.xml -> 54 rows
-12:01:18 tivtaam: sampled stores [14, 12, 2, 15]
-12:01:34   tivtaam: PriceFull PriceFull7290873255550-000-014-20261222-004004.gz -> 23638 rows
-12:01:43   tivtaam: PromoFull PromoFull7290873255550-000-014-20261222-004004.gz -> 33600 rows
-12:02:03   tivtaam: PriceFull PriceFull7290873255550-000-012-20261222-004004.gz -> 17982 rows
-12:02:10   tivtaam: PromoFull PromoFull7290873255550-000-012-20261222-004004.gz -> 32027 rows
-12:02:27   tivtaam: PriceFull PriceFull7290873255550-000-002-20261222-004004.gz -> 21840 rows
-12:02:34   tivtaam: PromoFull PromoFull7290873255550-000-002-20261222-004004.gz -> 33177 rows
-12:02:50   tivtaam: PriceFull PriceFull7290873255550-000-015-20261222-004004.gz -> 22420 rows
-12:02:56   tivtaam: PromoFull PromoFull7290873255550-000-015-20261222-004004.gz -> 33301 rows
-12:02:58 daily: 2026-12.csv now 5071 rows
-12:02:58 {"date": "2026-12-22", "run_utc": "2026-12-22T12:00:07+00:00", "chains": {"shufersal": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290027600007-002-290-20261222-030000.gz", "promo_file": "PromoFull7290027600007-002-290-20261222-030000.gz", "basket_items": 93, "found": 82, "on_promo": 23, "stores": {"290": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290027600007-002-290-20261222-030000.gz", "items": 5269}, "176": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290027600007-003-176-20261222-030000.gz", "items": 5870}, "128": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290027600007-002-128-20261222-030000.gz", "items": 5406}, "249": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290027600007-002-249-20261222-030000.gz", "items": 5247}, "135": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290027600007-008-135-20261222-030000.gz", "items": 5330}}}, "ramilevy": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290058140886-001-055-20261222-001015.gz", "promo_file": "PromoFull7290058140886-001-055-20261222-001113.gz", "basket_items": 95, "found": 91, "on_promo": 38, "stores": {"55": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290058140886-001-055-20261222-001015.gz", "items": 6879}}}, "tivtaam": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290873255550-000-014-20261222-004004.gz", "promo_file": "PromoFull7290873255550-000-014-20261222-004004.gz", "basket_items": 93, "found": 90, "on_promo": 11, "stores": {"14": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290873255550-000-014-20261222-004004.gz", "items": 13588}, "12": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290873255550-000-012-20261222-004004.gz", "items": 10921}, "2": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290873255550-000-002-20261222-004004.gz", "items": 12664}, "15": {"ok": true, "date": "2026-12-22", "price_file": "PriceFull7290873255550-000-015-20261222-004004.gz", "items": 13187}}}}}
+11:46:36 === mode daily ===
+11:46:38   shufersal: PriceFull PriceFull7290027600007-002-290-20261223-030000.gz -> 9062 rows
+11:46:39   shufersal: PromoFull PromoFull7290027600007-002-290-20261223-030000.gz -> 11064 rows
+11:46:41   shufersal: PriceFull PriceFull7290027600007-003-176-20261223-030000.gz -> 10419 rows
+11:46:42   shufersal: PromoFull PromoFull7290027600007-003-176-20261223-030000.gz -> 1691 rows
+11:46:43   shufersal: PriceFull PriceFull7290027600007-002-128-20261223-030000.gz -> 9371 rows
+11:46:44   shufersal: PromoFull PromoFull7290027600007-002-128-20261223-030000.gz -> 11330 rows
+11:46:45   shufersal: PriceFull PriceFull7290027600007-002-249-20261223-030000.gz -> 8946 rows
+11:46:46   shufersal: PromoFull PromoFull7290027600007-002-249-20261223-030000.gz -> 11091 rows
+11:46:47   shufersal: PriceFull PriceFull7290027600007-008-135-20261223-030000.gz -> 9174 rows
+11:46:48   shufersal: PromoFull PromoFull7290027600007-008-135-20261223-030000.gz -> 11215 rows
+11:47:01   ramilevy: no Stores file for store 0
+11:47:18 ramilevy: store selection FAILED ('DataFrame' object has no attribute 'store_id'); main store only this run
+11:48:05   ramilevy: PriceFull PriceFull7290058140886-001-055-20261223-120012.gz -> 14364 rows
+11:48:41   ramilevy: PromoFull PromoFull7290058140886-001-055-20261223-120116.gz -> 14253 rows
+11:48:47   tivtaam: Stores Stores7290873255550-000-20261223-050500.xml -> 54 rows
+11:48:50 tivtaam: sampled stores [14, 12, 2, 15]
+11:49:13   tivtaam: PriceFull PriceFull7290873255550-000-014-20261223-004004.gz -> 23637 rows
+11:49:27   tivtaam: PromoFull PromoFull7290873255550-000-014-20261223-004004.gz -> 33592 rows
+11:49:57   tivtaam: PriceFull PriceFull7290873255550-000-012-20261223-004004.gz -> 18015 rows
+11:50:10   tivtaam: PromoFull PromoFull7290873255550-000-012-20261223-004004.gz -> 32040 rows
+11:50:32   tivtaam: PriceFull PriceFull7290873255550-000-002-20261223-004004.gz -> 21850 rows
+11:50:46   tivtaam: PromoFull PromoFull7290873255550-000-002-20261223-004004.gz -> 33177 rows
+11:51:18   tivtaam: PriceFull PriceFull7290873255550-000-015-20261223-004004.gz -> 22433 rows
+11:51:31   tivtaam: PromoFull PromoFull7290873255550-000-015-20261223-004004.gz -> 33304 rows
+11:51:33 daily: 2026-12.csv now 5352 rows
+11:51:33 {"date": "2026-12-23", "run_utc": "2026-12-23T11:46:36+00:00", "chains": {"shufersal": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290027600007-002-290-20261223-030000.gz", "promo_file": "PromoFull7290027600007-002-290-20261223-030000.gz", "basket_items": 93, "found": 82, "on_promo": 24, "stores": {"290": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290027600007-002-290-20261223-030000.gz", "items": 5266}, "176": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290027600007-003-176-20261223-030000.gz", "items": 5863}, "128": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290027600007-002-128-20261223-030000.gz", "items": 5395}, "249": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290027600007-002-249-20261223-030000.gz", "items": 5244}, "135": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290027600007-008-135-20261223-030000.gz", "items": 5322}}}, "ramilevy": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290058140886-001-055-20261223-120012.gz", "promo_file": "PromoFull7290058140886-001-055-20261223-120116.gz", "basket_items": 95, "found": 91, "on_promo": 38, "stores": {"55": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290058140886-001-055-20261223-120012.gz", "items": 6880}}}, "tivtaam": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290873255550-000-014-20261223-004004.gz", "promo_file": "PromoFull7290873255550-000-014-20261223-004004.gz", "basket_items": 93, "found": 90, "on_promo": 11, "stores": {"14": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290873255550-000-014-20261223-004004.gz", "items": 13586}, "12": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290873255550-000-012-20261223-004004.gz", "items": 10940}, "2": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290873255550-000-002-20261223-004004.gz", "items": 12667}, "15": {"ok": true, "date": "2026-12-23", "price_file": "PriceFull7290873255550-000-015-20261223-004004.gz", "items": 13195}}}}}

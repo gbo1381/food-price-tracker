@@ -1,7 +1,7 @@
 {
- "promos": 33659,
- "active": 33659,
- "open_to_all": 4167,
+ "promos": 33678,
+ "active": 33678,
+ "open_to_all": 4168,
  "basket_hits": 124,
  "sample": [
   {
@@ -25,6 +25,17 @@
    "discounted_price": 14.31,
    "discount_rate": 10.0,
    "barcode": "7290010824823"
+  },
+  {
+   "promo_desc": "הנחה DM 10%",
+   "start": "2016-01-01T00:00:00.000",
+   "end": "2030-12-31T23:58:00.000",
+   "clubs": "1 - המועדון החדש",
+   "is_coupon": "0",
+   "min_qty": 1.0,
+   "discounted_price": null,
+   "discount_rate": null,
+   "barcode": "7290013751423"
   },
   {
    "promo_desc": "הנחה DM 10%",
@@ -58,17 +69,6 @@
    "discounted_price": null,
    "discount_rate": null,
    "barcode": "7290017177830"
-  },
-  {
-   "promo_desc": "יין מוני 2 ב 80 מועדון",
-   "start": "2018-01-24T00:00:00.000",
-   "end": "2027-01-04T14:34:00.000",
-   "clubs": "1 - המועדון החדש",
-   "is_coupon": "0",
-   "min_qty": 2.0,
-   "discounted_price": 80.0,
-   "discount_rate": null,
-   "barcode": "7290006744302"
   }
  ]
 }

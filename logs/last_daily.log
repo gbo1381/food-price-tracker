@@ -1,27 +1,110 @@
-12:59:28 === mode daily ===
-12:59:31   shufersal: PriceFull PriceFull7290027600007-002-290-20261229-030000.gz -> 9065 rows
-12:59:31   shufersal: PromoFull PromoFull7290027600007-002-290-20261229-030000.gz -> 10339 rows
-12:59:33   shufersal: PriceFull PriceFull7290027600007-003-176-20261229-030000.gz -> 10384 rows
-12:59:34   shufersal: PromoFull PromoFull7290027600007-003-176-20261229-030000.gz -> 1700 rows
-12:59:35   shufersal: PriceFull PriceFull7290027600007-002-128-20261229-030000.gz -> 9370 rows
-12:59:36   shufersal: PromoFull PromoFull7290027600007-002-128-20261229-030000.gz -> 10613 rows
-12:59:37   shufersal: PriceFull PriceFull7290027600007-002-249-20261229-030000.gz -> 8946 rows
-12:59:38   shufersal: PromoFull PromoFull7290027600007-002-249-20261229-030000.gz -> 10332 rows
-12:59:39   shufersal: PriceFull PriceFull7290027600007-008-135-20261229-030000.gz -> 9174 rows
-12:59:40   shufersal: PromoFull PromoFull7290027600007-008-135-20261229-030000.gz -> 10490 rows
-12:59:44   ramilevy: no Stores file for store 0
-12:59:44 ramilevy: store selection FAILED ('DataFrame' object has no attribute 'store_id'); main store only this run
-12:59:47   ramilevy: PriceFull PriceFull7290058140886-001-055-20261229-120158.gz -> 14265 rows
-12:59:49   ramilevy: PromoFull PromoFull7290058140886-001-055-20261229-120302.gz -> 14445 rows
-12:59:53   tivtaam: Stores Stores7290873255550-000-20261229-050510.xml -> 55 rows
-12:59:54 tivtaam: sampled stores [14, 12, 2, 15]
-12:59:57   tivtaam: PriceFull PriceFull7290873255550-000-014-20261229-032545.gz -> 23744 rows
-12:59:59   tivtaam: PromoFull PromoFull7290873255550-000-014-20261229-032545.gz -> 33703 rows
-13:00:04   tivtaam: PriceFull PriceFull7290873255550-000-012-20261229-032545.gz -> 18076 rows
-13:00:06   tivtaam: PromoFull PromoFull7290873255550-000-012-20261229-032545.gz -> 32126 rows
-13:00:11   tivtaam: PriceFull PriceFull7290873255550-000-002-20261229-032545.gz -> 21931 rows
-13:00:13   tivtaam: PromoFull PromoFull7290873255550-000-002-20261229-032545.gz -> 33279 rows
-13:00:18   tivtaam: PriceFull PriceFull7290873255550-000-015-20261229-032545.gz -> 22476 rows
-13:00:20   tivtaam: PromoFull PromoFull7290873255550-000-015-20261229-032545.gz -> 33387 rows
-13:00:21 daily: 2026-12.csv now 7038 rows
-13:00:21 {"date": "2026-12-29", "run_utc": "2026-12-29T12:59:28+00:00", "chains": {"shufersal": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290027600007-002-290-20261229-030000.gz", "promo_file": "PromoFull7290027600007-002-290-20261229-030000.gz", "basket_items": 93, "found": 82, "on_promo": 25, "stores": {"290": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290027600007-002-290-20261229-030000.gz", "items": 5269}, "176": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290027600007-003-176-20261229-030000.gz", "items": 5845}, "128": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290027600007-002-128-20261229-030000.gz", "items": 5385}, "249": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290027600007-002-249-20261229-030000.gz", "items": 5245}, "135": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290027600007-008-135-20261229-030000.gz", "items": 5317}}}, "ramilevy": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290058140886-001-055-20261229-120158.gz", "promo_file": "PromoFull7290058140886-001-055-20261229-120302.gz", "basket_items": 95, "found": 91, "on_promo": 37, "stores": {"55": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290058140886-001-055-20261229-120158.gz", "items": 6860}}}, "tivtaam": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290873255550-000-014-20261229-032545.gz", "promo_file": "PromoFull7290873255550-000-014-20261229-032545.gz", "basket_items": 93, "found": 90, "on_promo": 11, "stores": {"14": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290873255550-000-014-20261229-032545.gz", "items": 13654}, "12": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290873255550-000-012-20261229-032545.gz", "items": 10977}, "2": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290873255550-000-002-20261229-032545.gz", "items": 12711}, "15": {"ok": true, "date": "2026-12-29", "price_file": "PriceFull7290873255550-000-015-20261229-032545.gz", "items": 13223}}}}}
+10:55:32 === mode daily ===
+10:55:36   shufersal: PriceFull PriceFull7290027600007-002-290-20261230-030000.gz -> 9054 rows
+10:55:37   shufersal: PromoFull PromoFull7290027600007-002-290-20261230-030000.gz -> 10325 rows
+10:55:39   shufersal: PriceFull PriceFull7290027600007-003-176-20261230-030000.gz -> 10383 rows
+10:55:39   shufersal: PromoFull PromoFull7290027600007-003-176-20261230-030000.gz -> 1748 rows
+10:55:41   shufersal: PriceFull PriceFull7290027600007-002-128-20261230-030000.gz -> 9378 rows
+10:55:41   shufersal: PromoFull PromoFull7290027600007-002-128-20261230-030000.gz -> 10612 rows
+10:55:43   shufersal: PriceFull PriceFull7290027600007-002-249-20261230-030000.gz -> 8933 rows
+10:55:44   shufersal: PromoFull PromoFull7290027600007-002-249-20261230-030000.gz -> 10316 rows
+10:55:45   shufersal: PriceFull PriceFull7290027600007-008-135-20261230-030000.gz -> 9177 rows
+10:55:46   shufersal: PromoFull PromoFull7290027600007-008-135-20261230-030000.gz -> 10488 rows
+10:55:53   ramilevy: Stores Stores7290058140886-000-20261230-050500.xml -> 99 rows
+10:55:54 ramilevy: sampled stores [55, 5, 32, 24, 26]
+10:55:59   ramilevy: PriceFull PriceFull7290058140886-001-055-20261230-120011.gz -> 14262 rows
+10:56:02   ramilevy: PromoFull PromoFull7290058140886-001-055-20261230-120106.gz -> 14466 rows
+10:56:12   ramilevy: PriceFull PriceFull7290058140886-001-005-20261230-120020.gz -> 14582 rows
+10:56:18   ramilevy: PromoFull PromoFull7290058140886-001-005-20261230-120125.gz -> 14472 rows
+10:56:27   ramilevy: PriceFull PriceFull7290058140886-001-032-20261230-121500.gz -> 14329 rows
+10:56:29   ramilevy: PromoFull PromoFull7290058140886-001-032-20261230-121603.gz -> 14247 rows
+10:56:33   ramilevy: PriceFull PriceFull7290058140886-001-024-20261230-121500.gz -> 14492 rows
+10:56:36   ramilevy: PromoFull PromoFull7290058140886-001-024-20261230-121612.gz -> 14659 rows
+10:56:40   ramilevy: PriceFull PriceFull7290058140886-001-026-20261230-120019.gz -> 14148 rows
+10:56:42   ramilevy: PromoFull PromoFull7290058140886-001-026-20261230-120135.gz -> 14813 rows
+10:56:46   tivtaam: Stores Stores7290873255550-000-20261230-050511.xml -> 55 rows
+10:56:46 tivtaam: sampled stores [14, 12, 2, 15]
+10:56:51   tivtaam: PriceFull PriceFull7290873255550-000-014-20261230-004004.gz -> 23782 rows
+10:56:54   tivtaam: PromoFull PromoFull7290873255550-000-014-20261230-004004.gz -> 33620 rows
+10:57:01   tivtaam: PriceFull PriceFull7290873255550-000-012-20261230-004004.gz -> 18066 rows
+10:57:04   tivtaam: PromoFull PromoFull7290873255550-000-012-20261230-004004.gz -> 32034 rows
+10:57:11   tivtaam: PriceFull PriceFull7290873255550-000-002-20261230-004004.gz -> 21952 rows
+10:57:14   tivtaam: PromoFull PromoFull7290873255550-000-002-20261230-004004.gz -> 33194 rows
+10:57:21   tivtaam: PriceFull PriceFull7290873255550-000-015-20261230-004004.gz -> 22470 rows
+10:57:24   tivtaam: PromoFull PromoFull7290873255550-000-015-20261230-004004.gz -> 33299 rows
+10:57:56 carrefour: store selection FAILED (HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f00a158bce0>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))); main store only this run
+10:58:26 carrefour store 9: daily FAILED HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f00a158b860>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f00a158b860>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 876, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f00a158b860>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 344, in mode_daily
+    fp, prices = with_budget(600, download_kind, ad, "PriceFull", store)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 82, in with_budget
+    return fn(*a, **k)
+           ^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/collect.py", line 108, in download_kind
+    files = ad.list_files(kind, store_id=store_id) if kind != "Stores" else ad.list_files(kind)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/food-price-tracker/food-price-tracker/collector/sources.py", line 529, in list_files
+    r = self.s.get(self.BASE + "/", timeout=(15, TIMEOUT))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 717, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f00a158b860>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))
+10:58:26 daily: 2026-12.csv now 7319 rows
+10:58:26 {"date": "2026-12-30", "run_utc": "2026-12-30T10:55:32+00:00", "chains": {"shufersal": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290027600007-002-290-20261230-030000.gz", "promo_file": "PromoFull7290027600007-002-290-20261230-030000.gz", "basket_items": 93, "found": 82, "on_promo": 25, "stores": {"290": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290027600007-002-290-20261230-030000.gz", "items": 5261}, "176": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290027600007-003-176-20261230-030000.gz", "items": 5847}, "128": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290027600007-002-128-20261230-030000.gz", "items": 5392}, "249": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290027600007-002-249-20261230-030000.gz", "items": 5238}, "135": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290027600007-008-135-20261230-030000.gz", "items": 5314}}}, "ramilevy": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290058140886-001-055-20261230-120011.gz", "promo_file": "PromoFull7290058140886-001-055-20261230-120106.gz", "basket_items": 95, "found": 91, "on_promo": 37, "stores": {"55": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290058140886-001-055-20261230-120011.gz", "items": 6861}, "5": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290058140886-001-005-20261230-120020.gz", "items": 7097}, "32": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290058140886-001-032-20261230-121500.gz", "items": 6931}, "24": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290058140886-001-024-20261230-121500.gz", "items": 7043}, "26": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290058140886-001-026-20261230-120019.gz", "items": 6739}}}, "tivtaam": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290873255550-000-014-20261230-004004.gz", "promo_file": "PromoFull7290873255550-000-014-20261230-004004.gz", "basket_items": 93, "found": 90, "on_promo": 11, "stores": {"14": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290873255550-000-014-20261230-004004.gz", "items": 13666}, "12": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290873255550-000-012-20261230-004004.gz", "items": 10969}, "2": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290873255550-000-002-20261230-004004.gz", "items": 12719}, "15": {"ok": true, "date": "2026-12-30", "price_file": "PriceFull7290873255550-000-015-20261230-004004.gz", "items": 13221}}}, "carrefour": {"ok": false, "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f00a158b860>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))", "stores": {"9": {"ok": false, "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f00a158b860>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))"}}}}}

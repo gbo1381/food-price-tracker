@@ -1,16 +1,16 @@
 /home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:370: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
   links.round(6).to_csv(LINKS, index=False)
-days: 103 | wide days (last two months): 13
+days: 104 | wide days (last two months): 14
 basket      ym group  shelf  shelf_se  eff1  eff1_se  eff_all  eff_all_se  pairs  chains  stores
 narrow 2026-10  food  -0.17      0.05  1.36     0.56     3.49        0.80    326       4       4
 narrow 2026-10    fv   2.58      1.18  1.72     1.55     1.72        1.55     45       4       4
 narrow 2026-11  food   0.11      0.19  0.48     0.31     1.53        0.51    238       3       3
 narrow 2026-11    fv   1.68      0.89  1.06     1.71     1.06        1.71     34       3       3
-narrow 2026-12  food  -0.05      0.08 -0.54     0.38    -1.13        0.51    232       3       3
-narrow 2026-12    fv   1.95      1.64  1.94     2.23     1.94        2.23     31       3       3
+narrow 2026-12  food  -0.05      0.09 -0.55     0.37    -1.13        0.51    232       3       3
+narrow 2026-12    fv   1.96      1.67  1.87     2.29     1.87        2.29     31       3       3
       רשת יום אחרון שנאסף  ימים חסרים ב-30 הימים האחרונים  מוצרים בסל המקורי  נמצאו ביום האחרון  סניפים בסל הרחב ביום האחרון  מוצרים בסל הרחב ביום האחרון                 מצב
 carrefour      2026-10-21                              30                 96                  0                            0                            0 לא נאסף ביום האחרון
- ramilevy      2026-12-29                               4                 95                 91                            1                         6860                תקין
-shufersal      2026-12-29                               3                 93                 82                            5                        27061                תקין
-  tivtaam      2026-12-29                               5                 93                 90                            4                        50565                תקין
+ ramilevy      2026-12-30                               4                 95                 91                            5                        34671                תקין
+shufersal      2026-12-30                               3                 93                 82                            5                        27052                תקין
+  tivtaam      2026-12-30                               5                 93                 90                            4                        50575                תקין
 workbook -> /home/runner/work/food-price-tracker/food-price-tracker/data/workbook/מעקב מחירי מזון.xlsx

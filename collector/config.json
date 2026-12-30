@@ -3,6 +3,8 @@
     {"chain": "shufersal", "display": "שופרסל דיל (ראשי 290 — פ\"ת יכין סנטר; + 4 סניפים בפיזור ארצי)", "store_id": 290, "auto_regions": true},
     {"chain": "ramilevy", "display": "רמי לוי", "platform": "publishedprices", "username": "RamiLevi", "store_id": 55, "auto_regions": true},
     {"chain": "tivtaam", "display": "טיב טעם", "platform": "publishedprices", "username": "TivTaam", "store_id": 14, "auto_regions": true},
-    {"chain": "carrefour", "display": "קרפור (ראשי 9; + 4 סניפים בפיזור ארצי)", "store_id": 9, "auto_regions": true}
+    {"chain": "yohananof", "display": "יוחננוף", "platform": "publishedprices", "username": "yohananof", "store_id": 24, "auto_regions": true},
+    {"chain": "osherad", "display": "אושר עד", "platform": "publishedprices", "username": "osherad", "store_id": 26, "auto_regions": true},
+    {"chain": "carrefour", "display": "קרפור (ראשי 9; + 4 סניפים בפיזור ארצי)", "store_id": 9, "auto_regions": true, "where": "local"}
   ]
 }

@@ -14,6 +14,7 @@ from __future__ import annotations
 import gzip
 import io
 import json
+import os
 import random
 import re
 import time
@@ -496,6 +497,11 @@ class Carrefour:
 
     def __init__(self):
         self.s = _session(retries=1)
+        # prices.carrefour.co.il blocks GitHub's runner IPs; route only Carrefour through a proxy
+        # (set the CARREFOUR_PROXY secret to an allowed, ideally Israeli, endpoint). Empty -> direct.
+        proxy = os.environ.get("CARREFOUR_PROXY", "").strip()
+        if proxy:
+            self.s.proxies.update({"http": proxy, "https": proxy})
 
     def _links_from_html(self, html: str) -> list[dict]:
         out = []

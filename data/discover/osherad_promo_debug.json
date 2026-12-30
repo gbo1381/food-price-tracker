@@ -1,0 +1,74 @@
+{
+ "promos": 3202,
+ "active": 3202,
+ "open_to_all": 2882,
+ "basket_hits": 0,
+ "sample": [
+  {
+   "promo_desc": "נאצוס  מזרח ומערב  2 ב 16",
+   "start": "2026-12-13T00:00:00.000",
+   "end": "2027-12-31T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 16.0,
+   "discount_rate": 19.19,
+   "barcode": "5202175001515"
+  },
+  {
+   "promo_desc": "נאצוס  מזרח ומערב  2 ב 16",
+   "start": "2026-12-13T00:00:00.000",
+   "end": "2027-12-31T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 16.0,
+   "discount_rate": 19.19,
+   "barcode": "5202175001546"
+  },
+  {
+   "promo_desc": "נאצוס  מזרח ומערב  2 ב 16",
+   "start": "2026-12-13T00:00:00.000",
+   "end": "2027-12-31T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 16.0,
+   "discount_rate": 19.19,
+   "barcode": "5202175001560"
+  },
+  {
+   "promo_desc": "חמצוצים 100 גרם מיה  3 ב 20-",
+   "start": "2023-05-15T00:00:00.000",
+   "end": "2050-12-31T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 3.0,
+   "discounted_price": 20.0,
+   "discount_rate": 15.61,
+   "barcode": "7290018571828"
+  },
+  {
+   "promo_desc": "חמצוצים 100 גרם מיה  3 ב 20-",
+   "start": "2023-05-15T00:00:00.000",
+   "end": "2050-12-31T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 3.0,
+   "discounted_price": 20.0,
+   "discount_rate": 15.61,
+   "barcode": "7290018571835"
+  },
+  {
+   "promo_desc": "חמצוצים 100 גרם מיה  3 ב 20-",
+   "start": "2023-05-15T00:00:00.000",
+   "end": "2050-12-31T23:59:00.000",
+   "clubs": "0",
+   "is_coupon": "0",
+   "min_qty": 3.0,
+   "discounted_price": 20.0,
+   "discount_rate": 15.61,
+   "barcode": "7290018571842"
+  }
+ ]
+}

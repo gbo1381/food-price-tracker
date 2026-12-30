@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "run_utc": "2026-12-30T11:01:48+00:00",
+ "run_utc": "2026-12-30T11:28:12+00:00",
  "chains": {
   "shufersal": {
    "ok": true,
@@ -119,13 +119,61 @@
     }
    }
   },
-  "carrefour": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f1bc7c0f890>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))",
+  "yohananof": {
+   "ok": true,
+   "date": "2026-12-30",
+   "price_file": "PriceFull7290803800003-000-024-20261230-004101.gz",
+   "promo_file": "PromoFull7290803800003-000-024-20261230-004101.gz",
+   "basket_items": 0,
+   "found": 0,
+   "on_promo": 0,
    "stores": {
+    "24": {
+     "ok": true,
+     "date": "2026-12-30",
+     "price_file": "PriceFull7290803800003-000-024-20261230-004101.gz",
+     "items": 5942
+    }
+   }
+  },
+  "osherad": {
+   "ok": true,
+   "date": "2026-12-30",
+   "price_file": "PriceFull7290103152017-001-026-20261230-110502.gz",
+   "promo_file": "PromoFull7290103152017-001-026-20261230-110528.gz",
+   "basket_items": 0,
+   "found": 0,
+   "on_promo": 0,
+   "stores": {
+    "26": {
+     "ok": true,
+     "date": "2026-12-30",
+     "price_file": "PriceFull7290103152017-001-026-20261230-110502.gz",
+     "items": 3847
+    },
+    "5": {
+     "ok": true,
+     "date": "2026-12-30",
+     "price_file": "PriceFull7290103152017-001-005-20261230-110501.gz",
+     "items": 3771
+    },
+    "10": {
+     "ok": true,
+     "date": "2026-12-30",
+     "price_file": "PriceFull7290103152017-001-010-20261230-110502.gz",
+     "items": 3807
+    },
+    "23": {
+     "ok": true,
+     "date": "2026-12-30",
+     "price_file": "PriceFull7290103152017-001-023-20261230-105001.gz",
+     "items": 3745
+    },
     "9": {
-     "ok": false,
-     "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f1bc7c0f890>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))"
+     "ok": true,
+     "date": "2026-12-30",
+     "price_file": "PriceFull7290103152017-001-009-20261230-110502.gz",
+     "items": 3760
     }
    }
   }

@@ -1,0 +1,74 @@
+{
+ "promos": 4607,
+ "active": 4607,
+ "open_to_all": 4285,
+ "basket_hits": 0,
+ "sample": [
+  {
+   "promo_desc": "שישליק הודו 2קג ב65- רשתי",
+   "start": "2018-12-12T00:00:00.000",
+   "end": "2027-01-30T23:59:00.000",
+   "clubs": "0 - כלל הלקוחות",
+   "is_coupon": "0",
+   "min_qty": 1.9,
+   "discounted_price": 61.75,
+   "discount_rate": 19.0,
+   "barcode": "400433"
+  },
+  {
+   "promo_desc": "בייגלה ירושלמי וינואז",
+   "start": "2020-06-02T00:00:00.000",
+   "end": "2026-12-31T23:59:00.000",
+   "clubs": "0 - כלל הלקוחות",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 12.0,
+   "discount_rate": 13.0,
+   "barcode": "7290006805881"
+  },
+  {
+   "promo_desc": "צוואר כבש מעובד מופשר 59.90 רשתי",
+   "start": "2021-07-01T00:00:00.000",
+   "end": "2027-01-30T23:59:00.000",
+   "clubs": "0 - כלל הלקוחות",
+   "is_coupon": "0",
+   "min_qty": 0.01,
+   "discounted_price": 59.9,
+   "discount_rate": 33.0,
+   "barcode": "407753"
+  },
+  {
+   "promo_desc": "מקלות תירס",
+   "start": "2022-01-02T00:00:00.000",
+   "end": "2027-01-02T23:59:00.000",
+   "clubs": "0 - כלל הלקוחות",
+   "is_coupon": "0",
+   "min_qty": 3.0,
+   "discounted_price": 12.0,
+   "discount_rate": 18.0,
+   "barcode": "7290011644000"
+  },
+  {
+   "promo_desc": "כנפיים הודו טרי 14.90 רשתי",
+   "start": "2022-03-28T00:00:00.000",
+   "end": "2027-01-30T23:59:00.000",
+   "clubs": "0 - כלל הלקוחות",
+   "is_coupon": "0",
+   "min_qty": 0.01,
+   "discounted_price": 14.9,
+   "discount_rate": 6.0,
+   "barcode": "401034"
+  },
+  {
+   "promo_desc": "חלת באגט",
+   "start": "2022-04-26T00:00:00.000",
+   "end": "2026-12-31T23:59:00.000",
+   "clubs": "0 - כלל הלקוחות",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 14.0,
+   "discount_rate": 11.0,
+   "barcode": "24851"
+  }
+ ]
+}

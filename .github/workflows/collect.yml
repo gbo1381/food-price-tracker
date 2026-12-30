@@ -55,6 +55,7 @@ jobs:
         env:
           MODE: ${{ steps.mode.outputs.mode }}
           DATE: ${{ steps.mode.outputs.date }}
+          CARREFOUR_PROXY: ${{ secrets.CARREFOUR_PROXY }}
         run: |
           set -o pipefail
           mkdir -p logs

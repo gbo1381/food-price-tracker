@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "run_utc": "2026-12-30T10:55:32+00:00",
+ "run_utc": "2026-12-30T11:01:48+00:00",
  "chains": {
   "shufersal": {
    "ok": true,
@@ -121,11 +121,11 @@
   },
   "carrefour": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f00a158b860>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))",
+   "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f1bc7c0f890>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))",
    "stores": {
     "9": {
      "ok": false,
-     "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f00a158b860>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))"
+     "error": "HTTPSConnectionPool(host='prices.carrefour.co.il', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prices.carrefour.co.il', port=443) at 0x7f1bc7c0f890>, 'Connection to prices.carrefour.co.il timed out. (connect timeout=15)'))"
     }
    }
   }

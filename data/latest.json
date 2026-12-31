@@ -1,179 +1,179 @@
 {
- "date": "2026-12-30",
- "run_utc": "2026-12-30T12:12:00+00:00",
+ "date": "2026-12-31",
+ "run_utc": "2026-12-31T12:39:58+00:00",
  "chains": {
   "shufersal": {
    "ok": true,
-   "date": "2026-12-30",
-   "price_file": "PriceFull7290027600007-002-290-20261230-030000.gz",
-   "promo_file": "PromoFull7290027600007-002-290-20261230-030000.gz",
+   "date": "2026-12-31",
+   "price_file": "PriceFull7290027600007-002-290-20261231-030000.gz",
+   "promo_file": "PromoFull7290027600007-002-290-20261231-030000.gz",
    "basket_items": 93,
    "found": 82,
    "on_promo": 25,
    "stores": {
     "290": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290027600007-002-290-20261230-030000.gz",
-     "items": 5261
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290027600007-002-290-20261231-030000.gz",
+     "items": 5267
     },
     "176": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290027600007-003-176-20261230-030000.gz",
-     "items": 5847
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290027600007-003-176-20261231-030000.gz",
+     "items": 5852
     },
     "128": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290027600007-002-128-20261230-030000.gz",
-     "items": 5392
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290027600007-002-128-20261231-030000.gz",
+     "items": 5395
     },
     "249": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290027600007-002-249-20261230-030000.gz",
-     "items": 5238
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290027600007-002-249-20261231-030000.gz",
+     "items": 5248
     },
     "135": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290027600007-008-135-20261230-030000.gz",
-     "items": 5314
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290027600007-008-135-20261231-030000.gz",
+     "items": 5319
     }
    }
   },
   "ramilevy": {
    "ok": true,
-   "date": "2026-12-30",
-   "price_file": "PriceFull7290058140886-001-055-20261230-120011.gz",
-   "promo_file": "PromoFull7290058140886-001-055-20261230-120106.gz",
+   "date": "2026-12-31",
+   "price_file": "PriceFull7290058140886-001-055-20261231-120010.gz",
+   "promo_file": "PromoFull7290058140886-001-055-20261231-120106.gz",
    "basket_items": 95,
    "found": 91,
    "on_promo": 37,
    "stores": {
     "55": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290058140886-001-055-20261230-120011.gz",
-     "items": 6861
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290058140886-001-055-20261231-120010.gz",
+     "items": 6856
     },
     "5": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290058140886-001-005-20261230-120020.gz",
-     "items": 7097
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290058140886-001-005-20261231-120017.gz",
+     "items": 7092
     },
     "32": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290058140886-001-032-20261230-121500.gz",
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290058140886-001-032-20261231-121500.gz",
      "items": 6931
     },
     "24": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290058140886-001-024-20261230-121500.gz",
-     "items": 7043
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290058140886-001-024-20261231-121500.gz",
+     "items": 7040
     },
     "26": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290058140886-001-026-20261230-120019.gz",
-     "items": 6739
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290058140886-001-026-20261231-120019.gz",
+     "items": 6741
     }
    }
   },
   "tivtaam": {
    "ok": true,
-   "date": "2026-12-30",
-   "price_file": "PriceFull7290873255550-000-014-20261230-004004.gz",
-   "promo_file": "PromoFull7290873255550-000-014-20261230-004004.gz",
+   "date": "2026-12-31",
+   "price_file": "PriceFull7290873255550-000-014-20261231-004004.gz",
+   "promo_file": "PromoFull7290873255550-000-014-20261231-004004.gz",
    "basket_items": 93,
    "found": 90,
    "on_promo": 11,
    "stores": {
     "14": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290873255550-000-014-20261230-004004.gz",
-     "items": 13666
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290873255550-000-014-20261231-004004.gz",
+     "items": 13698
     },
     "12": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290873255550-000-012-20261230-004004.gz",
-     "items": 10969
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290873255550-000-012-20261231-004004.gz",
+     "items": 11004
     },
     "2": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290873255550-000-002-20261230-004004.gz",
-     "items": 12719
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290873255550-000-002-20261231-004004.gz",
+     "items": 12734
     },
     "15": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290873255550-000-015-20261230-004004.gz",
-     "items": 13221
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290873255550-000-015-20261231-004004.gz",
+     "items": 13249
     }
    }
   },
   "yohananof": {
    "ok": true,
-   "date": "2026-12-30",
-   "price_file": "PriceFull7290803800003-000-024-20261230-004101.gz",
-   "promo_file": "PromoFull7290803800003-000-024-20261230-004101.gz",
+   "date": "2026-12-31",
+   "price_file": "PriceFull7290803800003-000-024-20261231-004101.gz",
+   "promo_file": "PromoFull7290803800003-000-024-20261231-004101.gz",
    "basket_items": 0,
    "found": 0,
    "on_promo": 0,
    "stores": {
     "24": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290803800003-000-024-20261230-004101.gz",
-     "items": 5942
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290803800003-000-024-20261231-004101.gz",
+     "items": 5949
     }
    }
   },
   "osherad": {
    "ok": true,
-   "date": "2026-12-30",
-   "price_file": "PriceFull7290103152017-001-026-20261230-140502.gz",
-   "promo_file": "PromoFull7290103152017-001-026-20261230-140528.gz",
+   "date": "2026-12-31",
+   "price_file": "PriceFull7290103152017-001-026-20261231-140502.gz",
+   "promo_file": "PromoFull7290103152017-001-026-20261231-140528.gz",
    "basket_items": 0,
    "found": 0,
    "on_promo": 0,
    "stores": {
     "26": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290103152017-001-026-20261230-140502.gz",
-     "items": 3850
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290103152017-001-026-20261231-140502.gz",
+     "items": 3842
     },
     "5": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290103152017-001-005-20261230-140501.gz",
-     "items": 3773
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290103152017-001-005-20261231-140501.gz",
+     "items": 3764
     },
     "10": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290103152017-001-010-20261230-140502.gz",
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290103152017-001-010-20261231-140502.gz",
      "items": 3809
     },
     "23": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290103152017-001-023-20261230-135001.gz",
-     "items": 3748
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290103152017-001-023-20261231-135001.gz",
+     "items": 3736
     },
     "9": {
      "ok": true,
-     "date": "2026-12-30",
-     "price_file": "PriceFull7290103152017-001-009-20261230-140502.gz",
-     "items": 3764
+     "date": "2026-12-31",
+     "price_file": "PriceFull7290103152017-001-009-20261231-140502.gz",
+     "items": 3759
     }
    }
   }

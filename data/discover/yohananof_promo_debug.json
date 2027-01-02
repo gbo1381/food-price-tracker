@@ -1,7 +1,7 @@
 {
- "promos": 4543,
- "active": 4543,
- "open_to_all": 4234,
+ "promos": 4556,
+ "active": 4556,
+ "open_to_all": 4244,
  "basket_hits": 0,
  "sample": [
   {
@@ -14,6 +14,17 @@
    "discounted_price": 61.75,
    "discount_rate": 19.0,
    "barcode": "400433"
+  },
+  {
+   "promo_desc": "בייגלה ירושלמי וינואז",
+   "start": "2020-06-02T00:00:00.000",
+   "end": "2028-01-01T23:59:00.000",
+   "clubs": "0 - כלל הלקוחות",
+   "is_coupon": "0",
+   "min_qty": 2.0,
+   "discounted_price": 12.0,
+   "discount_rate": 13.0,
+   "barcode": "7290006805881"
   },
   {
    "promo_desc": "צוואר כבש מעובד מופשר 59.90 רשתי",
@@ -49,26 +60,15 @@
    "barcode": "401034"
   },
   {
-   "promo_desc": "כנפית טרי 2קג ב35- רשתי",
-   "start": "2022-09-08T00:00:00.000",
-   "end": "2027-01-30T23:59:00.000",
+   "promo_desc": "חלת באגט",
+   "start": "2022-04-26T00:00:00.000",
+   "end": "2028-01-01T23:59:00.000",
    "clubs": "0 - כלל הלקוחות",
    "is_coupon": "0",
-   "min_qty": 1.9,
-   "discounted_price": 33.25,
-   "discount_rate": 12.0,
-   "barcode": "407517"
-  },
-  {
-   "promo_desc": "שניצל הודו טרי 2קג ב75- רשתי",
-   "start": "2023-02-22T00:00:00.000",
-   "end": "2027-01-30T23:59:00.000",
-   "clubs": "0 - כלל הלקוחות",
-   "is_coupon": "0",
-   "min_qty": 1.9,
-   "discounted_price": 71.25,
-   "discount_rate": 13.0,
-   "barcode": "407340"
+   "min_qty": 2.0,
+   "discounted_price": 14.0,
+   "discount_rate": 11.0,
+   "barcode": "24851"
   }
  ]
 }

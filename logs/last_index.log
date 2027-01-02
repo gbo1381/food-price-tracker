@@ -1,6 +1,6 @@
 /home/runner/work/food-price-tracker/food-price-tracker/collector/build_index.py:370: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
   links.round(6).to_csv(LINKS, index=False)
-days: 106 | wide days (last two months): 16
+days: 107 | wide days (last two months): 17
 basket      ym group  shelf  shelf_se  eff1  eff1_se  eff_all  eff_all_se  pairs  chains  stores
 narrow 2026-10  food  -0.17      0.05  1.36     0.56     3.49        0.80    326       4       4
 narrow 2026-10    fv   2.58      1.18  1.72     1.55     1.72        1.55     45       4       4
@@ -8,15 +8,15 @@ narrow 2026-11  food   0.11      0.19  0.48     0.31     1.53        0.51    238
 narrow 2026-11    fv   1.68      0.89  1.06     1.71     1.06        1.71     34       3       3
 narrow 2026-12  food  -0.05      0.09 -0.56     0.37    -1.13        0.51    232       3       3
 narrow 2026-12    fv   1.95      1.70  1.78     2.34     1.78        2.34     31       3       3
-narrow 2027-01  food  -0.12      0.16 -0.26     0.18    -0.02        0.09    232       3       3
-narrow 2027-01    fv   3.10      2.22 -3.42     4.43    -3.42        4.43     30       3       3
-  wide 2027-01  food  -0.02      0.01 -0.27     0.04    -0.19        0.04  78956       3      10
-  wide 2027-01    fv   0.40      0.14 -0.50     0.22    -0.40        0.23   4632       3      10
+narrow 2027-01  food  -0.12      0.16  0.06     0.25     0.84        0.24    232       3       3
+narrow 2027-01    fv   3.10      2.22 -3.28     4.44    -3.28        4.44     30       3       3
+  wide 2027-01  food  -0.02      0.01  0.48     0.04     1.27        0.04  78862       3      10
+  wide 2027-01    fv   0.45      0.14 -0.24     0.22     0.13        0.23   4624       3      10
       רשת יום אחרון שנאסף  ימים חסרים ב-30 הימים האחרונים  מוצרים בסל המקורי  נמצאו ביום האחרון  סניפים בסל הרחב ביום האחרון  מוצרים בסל הרחב ביום האחרון                 מצב
 carrefour      2026-10-21                              30                 96                  0                            0                            0 לא נאסף ביום האחרון
   osherad      אין נתונים                              30                  0                  0                            5                        18923 לא נאסף ביום האחרון
- ramilevy      2027-01-01                               3                 95                 91                            5                        34691                תקין
-shufersal      2027-01-01                               2                 93                 81                            5                        27102                תקין
-  tivtaam      2027-01-01                               4                 93                 90                            4                        50711                תקין
-yohananof      אין נתונים                              30                  0                  0                            1                         5940 לא נאסף ביום האחרון
+ ramilevy      2027-01-02                               3                 95                 91                            5                        34703                תקין
+shufersal      2027-01-02                               2                 93                 81                            5                        27129                תקין
+  tivtaam      2027-01-02                               4                 93                 90                            4                        50760                תקין
+yohananof      אין נתונים                              30                  0                  0                            1                         5935 לא נאסף ביום האחרון
 workbook -> /home/runner/work/food-price-tracker/food-price-tracker/data/workbook/מעקב מחירי מזון.xlsx
